@@ -1,4 +1,4 @@
-Rauminformationssystem mittel Augmented Reality
+# Rauminformationssystem mittel Augmented Reality
 
 Büroräume werden häufig neu besetzt, ohne dass die Beschriftung an den Türen geändert werden. Besucher stehen außerhalb der Öffnungszeiten oft vor verschlossenen Türen ohne weitere Kontaktmöglichkeiten zu erhalten. 
 
@@ -13,8 +13,7 @@ Ziel dieser Applikation ist es Besuchern in einer Augmented Reality Anwendung we
     
 Dabei wird die Kamera eines mobilen Endgeräts verwendet. Die Informationen sollen direkt im Bild eingeblendet werden. Die Erkennung der jeweiligen Tür erfolgt durch Marker, welche vorher dort angebracht werden.
     
-weitere Anwendungsgebiete:
+# weitere Anwendungsgebiete:
 
-Die Anwendung kann verwendet werden, um Informationen zu Exponaten einer Ausstellung oder einem Museum zu erhalten.
-
-Dazu bietet sich ein Einsatz in der Röntgengedächnisstätte und bei der Semesterausstellung des Fachbereichs Gestaltung an. 
+* Die Anwendung kann verwendet werden, um Informationen zu Exponaten einer Ausstellung oder einem Museum zu erhalten.
+* Dazu bietet sich ein Einsatz in der Röntgengedächnisstätte und bei der Semesterausstellung des Fachbereichs Gestaltung an. 
