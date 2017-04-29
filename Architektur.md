@@ -7,7 +7,9 @@ udvide bietet einen aktuellen Debianserver ein, der Inhalte für den Client bere
 Vom udvide-Webserver werden Markerobjekte an die Vuforia-Cloud übermittelt. 
 
 [2. Die udvide-Mobilapplikation](https://github.com/derElias/udvide-Client/wiki)<br />
-Auf dem mobilen Androidgerät wird mittels der integrierten Kamera ein am jeweiligen Objekt angebrachter Marker fokussiert und abgetastet. Dieser wird von mobilem Vuforia Client erkannt, welcher daraufhin die Identifikationsnummer des Markers an die udvide-Mobilapplikation weiterreicht. Diese lädt nun das zugehörige Informationsobjekt aus dem udvide-Webserver und nutzt die Awesomium Browserengine um den darin enthaltenen HTML-Code mittels Unity-Engine auf das Display zu zeichnen.
+Auf dem mobilen Androidgerät wird mittels der integrierten Kamera ein am jeweiligen Objekt angebrachter Marker fokussiert und abgetastet. Dieser wird von mobilem Vuforia Client erkannt, welcher daraufhin die Identifikationsnummer des Markers an die udvide-Mobilapplikation weiterreicht.
+
+2.1. Letztere lädt nun das zugehörige Informationsobjekt aus dem udvide-Webserver und nutzt die Awesomium Browserengine um den darin enthaltenen HTML-Code mittels Unity-Engine auf das Display zu zeichnen.
 
 
 
