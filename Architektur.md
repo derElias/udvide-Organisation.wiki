@@ -13,7 +13,7 @@ Auf dem mobilen Androidgerät wird mittels der integrierten Kamera ein am jeweil
 
 2.2. Letztere lädt nun das zugehörige Informationsobjekt aus dem udvide-Webserver und nutzt die Awesomium Browserengine um den darin enthaltenen HTML-Code mittels Unity-Engine auf das Display zu zeichnen.
 
-
+[[Udvide_Architecture.pdf]]
 
 
 
