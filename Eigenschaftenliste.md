@@ -2,9 +2,9 @@
 1. Kerneigenschaft
 Ein Nutzer kann zu jedem Marker einen Informationseintrag abrufen. <br />
 Dieser kann beinhalten:
-* Bilder
-* Texte
-* Verlinkungen
+    * Bilder
+    * Texte
+    * Verlinkungen
 
 2. wichtige Eigenschaften <br />
 *  Ein Nutzer kann seine Position innerhalb des Gebäudes beim Abtasten eines Markers anhand einer einblendbaren Gebäudekarte ermitteln.
@@ -18,8 +18,8 @@ Ein Nutzer kann Informationen zu bereits abgetasteten Markern, sowie deren Posit
 1. Kerneigenschaft <br />
 Ein Gebäudeverantwortlicher kann für jedes Objekt je einen Marker erstellen, ändern und löschen. Zu diesem eindeutigen Marker lässt sich der in der mobilen Applikation darzustellende Inhalt in ein Content Management System über ein Webinterface eintragen. <br />
 Diese Inhalte können sein:
-* Bilder
-* Texte
-* Verlinkungen
+* * Bilder
+* * Texte
+* * Verlinkungen
 
 
