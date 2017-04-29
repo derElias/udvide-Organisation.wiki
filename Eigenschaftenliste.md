@@ -6,9 +6,9 @@ Dieser kann beinhalten:
     * Texte
     * Verlinkungen
 
-2.1. wichtige Eigenschaft
+2. 1. wichtige Eigenschaft
 Ein Nutzer kann seine Position innerhalb des Gebäudes beim Abtasten eines Markers anhand einer einblendbaren Gebäudekarte ermitteln.
-2.2. wichtige Eigenschaft
+2. 2. wichtige Eigenschaft
 Ein Nutzer kann über einen gescannten Mail-To-Link das Standardmailporgramm seines Androidgeräts öffnen.
 
 3. optionale Eigenschaft
