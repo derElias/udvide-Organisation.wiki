@@ -7,9 +7,9 @@ Dieser kann beinhalten:
 * Verlinkungen
 
 2. wichtige Eigenschaften <br />
-2. 1. Ein Nutzer kann seine Position innerhalb des Gebäudes beim Abtasten eines Markers anhand einer einblendbaren Gebäudekarte ermitteln.
+*  Ein Nutzer kann seine Position innerhalb des Gebäudes beim Abtasten eines Markers anhand einer einblendbaren Gebäudekarte ermitteln.
 
-2. 2. Ein Nutzer kann über einen gescannten Mail-To-Link das Standardmailporgramm seines Androidgeräts öffnen.
+* Ein Nutzer kann über einen gescannten Mail-To-Link das Standardmailporgramm seines Androidgeräts öffnen.
 
 3. optionale Eigenschaft <br />
 Ein Nutzer kann Informationen zu bereits abgetasteten Markern, sowie deren Position in einer History einsehen.
