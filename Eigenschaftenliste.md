@@ -22,4 +22,6 @@ Diese Inhalte können sein:
     * Texte
     * Verlinkungen
 
+* Ein Gebäudeverantwortlicher kann die Zuordnung von Informationen zu Markern sowie deren Position verändern.
 
+2. wichtige Eigenschaften
