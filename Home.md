@@ -1,1 +1,7 @@
-Welcome to the udvide-Organisation wiki!
+Willkommen im Udvide Organisations Wiki
+
+Dieses Repository richtet sich an potentielle Kunden sowie Projektleiter, die diese Projekt evtl. weiterführen. Tiefergehende technische Dokumentationen entnehmen Sie bitter den jeweiligen Repositories des [Clients](https://github.com/derElias/udvide-Client/wiki) und des [Servers](https://github.com/derElias/udvide-Server/wiki).
+
+Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmierprojekts im Sommersemester an der Fachhochschule Würzburg-Schweinfurt erstellt wird. Es stellt moderne Augmented-Reality-Anwendung dar, die es Nutzern ermöglicht, Informationen zu Objekten in ihrer unmittelbaren Nähe mittels einer mobilen Androidapplikation zu erhalten. 
+Mögliche Anwendungsgebiete sind dabei der Einsatz in öffentlichen Institutionen, Bürogebäuden, Museen und Ausstellungen.
+ 
