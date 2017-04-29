@@ -16,4 +16,4 @@ Dabei wird die Kamera eines mobilen Endgeräts verwendet. Die Informationen soll
 # weitere Anwendungsgebiete:
 
 * Die Anwendung kann verwendet werden, um Informationen zu Exponaten einer Ausstellung oder einem Museum zu erhalten.
-* Dazu bietet sich ein Einsatz in der Röntgengedächnisstätte und bei der Semesterausstellung des Fachbereichs Gestaltung an. 
+* Dazu bietet sich ein Einsatz in der [Röntgengedächnisstätte](http://wilhelmconradroentgen.de/de/start) und bei der Semesterausstellung des [Fachbereich Gestaltung](http://gestaltung.fh-wuerzburg.de/) an. 
