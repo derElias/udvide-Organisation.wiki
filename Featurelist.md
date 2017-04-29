@@ -8,5 +8,7 @@ Diese Inhalte können sein:
     * Mail-To-Links, welche das Standardmailprogramm des Androidgerätsöffnen
 
 2. wichtiges Feature
+Ein Nutzer kann seine Position innerhalb des Gebäudes beim Abtasten eines Markers anhand einer einblendbaren Gebäudekarte ermitteln.
 
 3. optionales Feature
+Ein Nutzer kann Informationen zu bereits abgetasteten Markern, sowie deren Position in einer History einsehen.
