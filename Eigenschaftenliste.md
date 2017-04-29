@@ -15,13 +15,16 @@ Dieser kann beinhalten:
 * Ein Nutzer kann Informationen zu bereits abgetasteten Markern, sowie deren Position in einer History einsehen.
 
 # Webclient
-1. Kerneigenschaft <br />
+1. Kerneigenschaften <br />
 * Ein Gebäudeverantwortlicher kann für jedes Objekt je einen Marker erstellen, ändern und löschen. Zu diesem eindeutigen Marker lässt sich der in der mobilen Applikation darzustellende Inhalt in ein Content Management System über ein Webinterface eintragen. <br />
 Diese Inhalte können sein:
     * Bilder
     * Texte
     * Verlinkungen
 
-* Ein Gebäudeverantwortlicher kann die Zuordnung von Informationen zu Markern sowie deren Position verändern.
+* Ein Gebäudeverantwortlicher kann die Zuordnung von Informationen zu Markern verändern.
 
-2. wichtige Eigenschaften
+2. wichtige Eigenschaften <br />
+* Ein Gebäudeverantwortlicher kann eine Gebäudekarte hinzufügen und löschen.
+
+* Ein Gebäudeverantwortlicher kann die Position von Markern ändern.
