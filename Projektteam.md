@@ -5,6 +5,6 @@ Verantwortlich für die einzelnen Softwarekomponenten sind die Studenten:
 * Nicolae Ababei - mobiler Client und Kommunikation zur Vuforia-Cloud
 * Siegfried Sehne - mobiler Client und Kommunikation zum udvide-Server
 * Simon Janssen - udvide-Server und Kommunikation zur Vuforia-Cloud
-* Lukas Ziegler - udvide-Server, Hardwarebetreuung, Datenbank, Datenbankanbindung und Dokumentation
+* Lukas Ziegler - udvide-Server, Datenbank und Dokumentation
 
 betreut werden sie dabei durch den wissenschaftlichen Mitarbeiter M.Sc. Toni Fetzer, der als Product-Owner fungiert.
