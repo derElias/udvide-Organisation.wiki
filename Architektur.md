@@ -1,17 +1,17 @@
-udvide gliedert sich in in zwei Komponenten: 
+Udvide gliedert sich in in zwei Komponenten: 
 
-[1. Der udvide-Webserver](https://github.com/derElias/udvide-Server/wiki)<br />
-udvide bietet einen aktuellen Debianserver ein, der Inhalte für den Client bereitstellt. Darauf kommt eine My-SQL-Datenbank zum Einsatz, die Informationen zu allen Objekten enthält, die dem System bekannt sind. Ein Apache2-Server stellt sowohl ein Content-Management-System für die Verwaltung von Objekten als auch ein Webinterface zur Verfügung, in das ein Gebäudeverantwortlicher neue Objekte eintragen und Informationen zu bestehenden Objekten hinzufügen kann.
+[1. Der Udvide-Webserver](https://github.com/derElias/udvide-Server/wiki)<br />
+Udvide bietet einen aktuellen Debianserver ein, der Inhalte für den Client bereitstellt. Darauf kommt eine My-SQL-Datenbank zum Einsatz, die Informationen zu allen Objekten enthält, die dem System bekannt sind. Ein Apache2-Server stellt sowohl ein Content-Management-System für die Verwaltung von Objekten als auch ein Webinterface zur Verfügung, in das ein Gebäudeverantwortlicher neue Objekte eintragen und Informationen zu bestehenden Objekten hinzufügen kann.
 
 1.1. Anbindung zum Vuforia-Server
-Vom udvide-Webserver werden Markerobjekte an die Vuforia-Cloud übermittelt. 
+Vom Udvide-Webserver werden Markerobjekte an die Vuforia-Cloud übermittelt. 
 
-[2. Die udvide-Mobilapplikation](https://github.com/derElias/udvide-Client/wiki)<br />
+[2. Die Udvide-Mobilapplikation](https://github.com/derElias/udvide-Client/wiki)<br />
 Auf dem mobilen Androidgerät wird mittels der integrierten Kamera ein am jeweiligen Objekt angebrachter Marker fokussiert und abgetastet.
 
 2.1. Dieser wird von mobilem Vuforia Client erkannt, welcher daraufhin die Identifikationsnummer des Markers aus der Vuforia-Cloud lädt und an die udvide-Mobilapplikation weiterreicht.
 
-2.2. Letztere lädt nun das zugehörige Informationsobjekt aus dem udvide-Webserver und nutzt die Awesomium Browserengine um den darin enthaltenen HTML-Code mittels Unity-Engine auf das Display zu zeichnen.
+2.2. Letztere lädt nun das zugehörige Informationsobjekt aus dem Udvide-Webserver und nutzt die Awesomium Browserengine um den darin enthaltenen HTML-Code mittels Unity-Engine auf das Display zu zeichnen.
 
 [Architekturmodell](https://github.com/derElias/udvide-Organisation/blob/master/Udvide_Architecture.pdf)
 
