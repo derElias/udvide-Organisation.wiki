@@ -8,25 +8,12 @@ vertritt einen Open-Source-Ansatz. Das Basispaket bringt eine optische Markererk
 
 Um eine Entscheidung für ein konkretes Framework zu treffen entwickelte das Projektteam zwei lauffähige Testanwendungen für Androidgeräte mittels der Unity-Grafik-Engine. 
 
-Dabei war es bei ARToolkit möglich, die Markerdatenbank direkt zu verwalten und eine eigene Schnittstelle zwischen der mobilen Anwendung und dem Webserver zu erstellen. <br />
+Dabei war es bei der ARToolkit-Anwendung möglich, die Markerdatenbank direkt zu verwalten und eine eigene Schnittstelle zwischen der mobilen Anwendung und dem Webserver zu erstellen. <br />
 Allerdings war es nur durch eine aufwändige Lösung möglich, die maximale Kameraauflösung des Testgeräts zu verwenden. Es kam beim Testen zu Performanceproblemen in Form von niedrigen Framerates und Tearing, also einem Zerreißen des Bildes, das sich das Anzeigen der Einzelbilder nicht mit der Bildwiederholfrequenz des Monitorssynchronisieren lies. Im Praxiseinsatz würde ein solches Verhalten die Aktzeptanz der Anwendung beim Kunden senken.  <br />
 Des Weiteren erzeugte das Markertracking eine hohe Anzahl an falsch positiven Ergebnissen. D.h. es wurden auch Bilder von Buchstaben und Zahlen, sowie Muster als Maker erkannt, die nicht als solche eingelernt wurden. <br />
- 
 
-u diesem Effekt kann es kommen, wenn der Aufbau und das Anzeigen der Einzelbilder nicht mit der Bildwiederholfrequenz des Monitors synchronisiert sind
+Die Testanwendung unter vuforia zeichnete sich durch eine gute Erkennungsrate der Marker aus. Dabei kam es im Test nicht zu falsch positiven Ergebnissen. Auch die Anzahl der falsch negativen Resultate blieb in einem akzeptablen Bereich. Die Kameraauflösung des Endgeräts lies sich ohne Probleme übernehmen. Die Performance war mehr als ausreichend und ein Screen Tearing trat nicht auf. <br />
+Da vuforia proprietär ist, stellt der Vuforia Cloud Server für uns eine Blackbox dar. Dieser verwaltet die Marker und sendet verwaltet die darzustellenden Objekte. <br />
+Weiterhin ist die Zahl der monatlichen Markerscans auf eintausend und die Anzahl der Marker auf einhundert begrenzt. 
 
-Entscheidung für vuforia
-- vuforia Server als BlackBox
-+ gute Erkennungsrate bei Markern
-+ Auflösung der Kamera problemlos übernommen
-+ gute Performance
-(+ Vorkenntnisse bei einem Teammate vorhanden)
-
-
-gegen ARToolkit
-+ Open Source
-+ eigene Datenbank direkt integrierbar
-- Performanceprobleme -> Akzeptanz beim Kunden sinkt
-- Tearing
-- Auflösung der Kamera
-- Tracking: Erkennungsrate zu hoch -> auch gewöhnliche Texte wurden als Marker erkannt.
+Da die Begrenzungen voraussichtlich nicht den Umfang unseres Projektes einschränken und die Programmierschnittstelle des vuforia Cloud Servers gut dokumentiert ist, überwogen für uns die Vorteile des vuforia Frameworks. Zudem halten wir es für günstig uns im Rahmen unserer Ausbildung mit einem verbreiteten Programmiergerüst zu beschäftigen. Mit vuforia wurden bereits 20 000 Anwendungen für mobile Geräte entwickelt. Die Akzeptanz beim Kunden dürfte durch diese Entscheidung steigen. 
