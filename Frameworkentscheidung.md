@@ -8,3 +8,25 @@ vertritt einen Open-Source-Ansatz. Das Basispaket bringt eine optische Markererk
 
 Um eine Entscheidung für ein konkretes Framework zu treffen entwickelte das Projektteam zwei lauffähige Testanwendungen für Androidgeräte mittels der Unity-Grafik-Engine. 
 
+Dabei war es bei ARToolkit möglich, die Markerdatenbank direkt zu verwalten und eine eigene Schnittstelle zwischen der mobilen Anwendung und dem Webserver zu erstellen. <br />
+Allerdings war es nur durch eine aufwändige Lösung möglich, die maximale Kameraauflösung des Testgeräts zu verwenden. Es kam beim Testen zu Performanceproblemen in Form von niedrigen Framerates und Tearing, also einem Zerreißen des Bildes, das sich das Anzeigen der Einzelbilder nicht mit der Bildwiederholfrequenz des Monitorssynchronisieren lies. Im Praxiseinsatz würde ein solches Verhalten die Aktzeptanz der Anwendung beim Kunden senken.  <br />
+Des Weiteren erzeugte das Markertracking eine hohe Anzahl an falsch positiven Ergebnissen. D.h. es wurden auch Bilder von Buchstaben und Zahlen, sowie Muster als Maker erkannt, die nicht als solche eingelernt wurden. <br />
+ 
+
+u diesem Effekt kann es kommen, wenn der Aufbau und das Anzeigen der Einzelbilder nicht mit der Bildwiederholfrequenz des Monitors synchronisiert sind
+
+Entscheidung für vuforia
+- vuforia Server als BlackBox
++ gute Erkennungsrate bei Markern
++ Auflösung der Kamera problemlos übernommen
++ gute Performance
+(+ Vorkenntnisse bei einem Teammate vorhanden)
+
+
+gegen ARToolkit
++ Open Source
++ eigene Datenbank direkt integrierbar
+- Performanceprobleme -> Akzeptanz beim Kunden sinkt
+- Tearing
+- Auflösung der Kamera
+- Tracking: Erkennungsrate zu hoch -> auch gewöhnliche Texte wurden als Marker erkannt.
