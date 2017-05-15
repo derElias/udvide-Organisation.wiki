@@ -6,5 +6,5 @@ ist ein Entwicklungswerkzeug für Augmented Reality Anwendungen, das von Qualcom
 2. ARToolkit <br />
 vertritt einen Open-Source-Ansatz. Das Basispaket bringt eine optische Markererkennung mit und ist beliebig erweiterbar. Die Implementierung der Computer-Vision-Algorithmen kann durch den Entwickler eingesehen werden. ARToolkit ist plattformunabhängig und damit unter Windows, MacOS x, Linux, Android, IOS und als Unity-Erweiterung lauffähig.
 
-Um eine Entscheidung für ein konkretes Framework zu treffen entwickelte das Projektteam zwei lauffähige Testanwendungen für Androidgeräte mittels der Unityengine. 
+Um eine Entscheidung für ein konkretes Framework zu treffen entwickelte das Projektteam zwei lauffähige Testanwendungen für Androidgeräte mittels der Unity-Grafik-Engine. 
 
