@@ -1,5 +1,4 @@
 # Scrum
-
 In einem zu Beginn durchgeführten **Kick Off Meeting** einigten sich die Projektgruppe auf das Vorgehensmodell des Projektmanagements **Scrum**. 
 
 Dabei wurde folgende **Rollenverteilung** festgelegt:
@@ -14,3 +13,5 @@ Jeden zweiten Mittwoch trifft sich das Team zu einem **Sprint Review**. Bei dies
 Direkt im Anschluss findet innerhalb der Projektteams eine **Sprint Retrospektive** statt. Dabei wird die Arbeitsweise des Teams hinterfragt und ehrliche Kritik an der Art der Zielerreichung geübt. Es werden neue Praktiken und Methoden besprochen und gegebenenfalls eingeführt. Nicht genutzte Arbeitsweisen, oder solche die sich als nicht effektiv herausstellten werden ausdrücklich im Team abgelehnt. Eine Verbesserung, die innerhalb einer Retrospektive erarbeitet wurde ist beispielsweise diese Repository, dessen Wiki und das regelmäßige Einpflegen der Aufgaben.
 
 In unregelmäßigen Abständen veranstaltet das Team **Projekttage** an denen nur an einer einzigen größeren Teilaufgabe gearbeitet und diese im gesamten Team abgeschlossen wird. Dabei werden Entscheidungen von großer Tragweite getroffen, an denen jedes Teammitglied beteiligt werden muss. Beispielhaft dafür ist das Entwickeln verschiedener Prototypen für die unterschiedliche Augmented Reality Frameworks vuforia und ARToolkit sowie die Entscheidung über ein konkretes 3-Tier-Architekturmodel. Anschließend wird der Product Owner über die getroffenen Entscheidungen informiert. 
+
+# Pair Programming
