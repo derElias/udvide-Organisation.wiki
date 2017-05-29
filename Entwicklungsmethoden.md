@@ -1,3 +1,5 @@
+# Scrum
+
 In einem zu Beginn durchgeführten **Kick Off Meeting** einigten sich die Projektgruppe auf das Vorgehensmodell des Projektmanagements **Scrum**. 
 
 Dabei wurde folgende **Rollenverteilung** festgelegt:
