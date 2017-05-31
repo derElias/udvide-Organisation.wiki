@@ -8,9 +8,9 @@ Diese Lösung hätte die Gesamtanwendung zwar unabhänig von einem externen Serv
 3. Der Benutzer wäre gezwungen große Datenmengen beim Start der Anwendung bzw. beim Betreten des Gebäudes aus dem lokalem Netz herunter zu laden, was die Akzeptanz der Applikation beim Kunden gefährden würde.
 
 Mit der letztlich gewählten Archtiketur, die einen Kommunikation des Udvide-Webservers unter Einbeziehung des Vuforia-Cloudservers vorsieht,
-* müssen nur wirklich vom Benutzer gescannte Objekte vom Udvide-Webserver geladen werden
-* wird der lokale Cache mit gescannten Markerobjekte auf dem mobilen Endgerät klein gehalten
-* kann die gut dokumentierte Programmierschnittstelle zur Anwendungsprogrammierung des Vuforia Web Services genutzt werden
+* müssen nur wirklich vom Benutzer gescannte Objekte vom Udvide-Webserver geladen werden.
+* wird der lokale Cache mit gescannten Markerobjekte auf dem mobilen Endgerät klein gehalten.
+* kann die gut dokumentierte Programmierschnittstelle zur Anwendungsprogrammierung des Vuforia Web Services genutzt werden.
 
 
 
