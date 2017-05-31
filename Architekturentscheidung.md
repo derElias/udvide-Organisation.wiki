@@ -1,6 +1,10 @@
 Neben unserer gewählten Anwendungsarchitektur mit Einbeziehung des Vuforia Cloud Servers stand uns eine konkurrierende Architektur mit einer lokalen Speicherung aller Markerobjekte auf dem mobilen Endgerät zur Auswahl.
-Dabei erkennt der mobile vuforia Klient einen Marker, und lädt zugehörigen Informationen direkt aus einer Datei mit Informationsobjekten im lokalen Speicher des mobilen Geräts.
-
+Dabei erkennt der mobile vuforia Klient einen Marker, und lädt zugehörigen Informationen direkt aus einer Datei mit Informationsobjekten im lokalen Speicher des mobilen Geräts. 
+Um eine endgültige Entscheidung zu treffen, wurde mit Alexander Frühwald ein Student aus einer Projekarbeitsgruppe hinzugezogen, die sich ebenfalls mit Augmented Reality befasst. 
+Bei diesem Treffen entschied sich das Projektteam gegen eine Architektur mit lokaler Speicherung aller Markerobjekte. 
+Diese Lösung hätte die Gesamtanwendung zwar unabhänig von einem externen Server gemacht, und uns damit die Implementierung einer separaten Anbindung des Udvide-Webservers an den Vuforia-Servers erspart, allerdings überwogen folgende Nachteile:
+1. Die lokale Datenhaltung auf dem mobilem Endgerät hätte einen Zusätzlichen Entwicklungsaufwand einschließlich der Anbindung einer Datenbankdatei an den Vuforia-Klienten bedeutet
+2. 
 
 
 Entscheidung für eine Architektur mit Vuforia Server
