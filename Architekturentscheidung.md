@@ -11,23 +11,3 @@ Mit der letztlich gewählten Archtiketur, die einen Kommunikation des Udvide-Web
 * müssen nur wirklich vom Benutzer gescannte Objekte vom Udvide-Webserver geladen werden.
 * wird der lokale Cache mit gescannten Markerobjekte auf dem mobilen Endgerät klein gehalten.
 * kann die gut dokumentierte Programmierschnittstelle zur Anwendungsprogrammierung des Vuforia Web Services genutzt werden.
-
-
-
-Entscheidung für eine Architektur mit Vuforia Server
-+ nur wirklich gescannte Objekte müssen vom Server geladen werden
-+ lokaler Cache auf mobilen Endgerät wird klein gehalten
-+ vuforia API kann verwendet werden und ist gut Dokumentiert
-- Abhängig von Vuforia Server, der für uns eine BlackBox darstellt
-- separate Anbindungen für udvide-Server und udvide-Client zu Vuforia-Server
-
-gegen eine Architektur mit lokaler Speicherung aller Markerobjekte
-- sämtliche Objekte eines Gebäudes müssen beim ersten Scan vom Server geladen werden
-- lokale Datenhaltung auf mobilem Endgerät
-- große Downloads für User
-- Anbindung der lokalen Datenbank an Vuforia-Client schlecht dokumentiert
-
-+ unabhänig von fremden Servern
-+ einfachere Anbindung von Client an Server
-+ unabhängig vom Internet
-
