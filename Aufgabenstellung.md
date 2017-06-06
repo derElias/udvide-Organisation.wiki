@@ -13,8 +13,7 @@ Ziel dieser Applikation ist es Besuchern in einer Augmented Reality Anwendung we
 Dabei wird die Kamera eines mobilen Endgeräts verwendet. Die Informationen sollen direkt im Bild eingeblendet werden. Die Erkennung der jeweiligen Tür erfolgt durch Marker, welche vorher dort angebracht werden.
     
 # weitere Anwendungsgebiete:
-* Die Anwendung kann verwendet werden, um Informationen zu Exponaten einer Ausstellung oder einem Museum zu erhalten.
-* Dazu bietet sich ein Einsatz in der [Röntgengedächnisstätte](http://wilhelmconradroentgen.de/de/start) und bei der Semesterausstellung des [Fachbereich Gestaltung](http://gestaltung.fh-wuerzburg.de/) an. 
+Die Anwendung kann verwendet werden, um Informationen zu Exponaten einer Ausstellung oder einem Museum zu erhalten. Dazu bietet sich ein Einsatz in der [Röntgengedächnisstätte](http://wilhelmconradroentgen.de/de/start) und bei der Semesterausstellung des [Fachbereich Gestaltung](http://gestaltung.fh-wuerzburg.de/) an. 
 
 # Abgrenzung zu anderen Aufgaben
 Es ist nicht Ziel des Projekts eine Augmented Reality Anwendung zu erstellen, die es ermöglicht Objekte ohne eigenen Marker, etwa durch Methoden des Computer Vision, zu erkennen. Auch sollen nicht Teile des Objekts, wie beispielsweise Schriftzüge, als Marker genutzt werden. Die Objekte werden nicht anhand ihrer Koordinaten erkannt. 
