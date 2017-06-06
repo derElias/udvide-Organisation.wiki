@@ -10,3 +10,9 @@ Objekt- und Gebäudeverantwortliche müssen in der Lage sein, neue Objekte in de
 Zu jedem Ojbekt muss ein Marker zugeordnet werden. Dieser kann entweder vom Benutzer selbst hochgeladen oder in der Webschnittstelle direkt generiert werden. <br />
 [Use Case Diagram](https://github.com/derElias/udvide-Organisation/blob/master/Objekt_anlegen.pdf)
 
+# Anwendungsfall Objektinformationen ändern
+Die zusätzlichen Informationen eines Objekts werden in dessen Lebenszyklus voraussichtlich mehrfach geändert. Damit nicht jedesmal ein neuer Marker erstellt und angebracht werden muss, ist es nötig, die Informationen, welche mit einem Marker verknüpft sind getrennt zu ändern. Dabei kann ein Objekt- oder Gebäudeverantwortlicher Texte, Bilder und Links zu Webseiten oder E-Mailadressen hinzufügen. <br />
+[Use Case Diagram](https://github.com/derElias/udvide-Organisation/blob/master/Informationen_aendern.pdf)
+
+
+[Use Case Diagram](https://github.com/derElias/udvide-Organisation/blob/master/Informationen_aendern.pdf)
