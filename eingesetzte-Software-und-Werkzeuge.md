@@ -1,13 +1,12 @@
 # Entwicklungsumgebungen
 ## Unity Grafikengine
+Eine Entwicklungsumgebung für grafisch anspruchsvolle 
 
 ## Vuforia Framework
 
 # Datenbankwerkzeuge
 ## PHP Storm
-
 ## MySQL-Workbench
-
 ## php-MyAdmin
 
 # Projektmanagementwerkzeuge
