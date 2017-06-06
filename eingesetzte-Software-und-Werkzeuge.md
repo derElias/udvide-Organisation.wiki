@@ -23,18 +23,19 @@ Die hochschuleigene Datencloud wird genutzt, um Mitschriften der Betreuertermine
 Sollte ein Projektmitglied nicht persönlich bei einem Treffen anwesend sein, wird es soweit möglich per IP-Telefonie zugeschaltet
 ## [WhatsApp](https://www.whatsapp.com/?l=de) 
 Eine speziell dafür angelegte Projektgruppe informiert die Teammitglieder über Termine und Treffpunkte. Zusätzlich können Fragen zum Projekt für alle sichtbar gestellt werden. 
-## Outlook
+## [Outlook](https://www.microsoft.com/de-de/outlook-com/)
 Die Projektmitglieder verwenden ihre E-Mail-Adresse der Hochschule. Nachrichten werden regelmäßig abgerufen und beantwortet.
 
 # Modellierungswerkzeug
-# draw.io
-
-# Quelltext-Datenbanken
-## github
+[draw.io](https://www.draw.io/)
+Für das Erstellen verschiedener UML-Diagramme kommt die frei zugängliche Webanwendung draw.io zum Einsatz. So können verschiedene Teammitglieder am gleichen Diagramm arbeiten ohne sich auf eine spezielle lokal installierte Software verlassen zu müssen. 
 
 # Versionsverwaltung
-## git
-## sourcetree
+## github
+Die Verwaltung des Quelltextes wie auch dieses Wiki, das als Projektdokumentation dient wird über drei Repositories für unterschiedliche Zielgruppen organisiert. Dabei arbeiten verschiedene Teams an unterschiedlichen Repositories. So können mobile Anwendung und Server getrennt voneinander entwickelt werden. Zudem sind die Informationen für die jeweilige Zielperson schneller auffindbar. 
 
-# Zielplattform
-## Android
+## [git](https://git-scm.com/)
+Die jeweiligen Quelltextdateien werden von jedem Teammitglied lokal gespeichert, vor jedem Meilenstein aktualisiert und anschließend mit dem github repository vereinigt.
+
+## [sourcetree](https://de.atlassian.com/software/sourcetree)
+Zum Aktualisiern der Quelltextdatenbanken wird das Quellcodeverwaltungswerkzeug Sourcetree verwendet. Dieses bietet eine grafische Oberfläche, in der Quellcode vom Server geholt und auf den Server geladen, sowie Abzweigungen des Projekts erstellt und wieder zusammengeführt werden. 
