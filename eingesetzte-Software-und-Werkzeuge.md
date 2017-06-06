@@ -3,12 +3,16 @@
 Dabei handelt es sich um eine Entwicklungsumgebung für grafisch anspruchsvolle Anwendungen. Sie wird genutzt, um die mobile Augmented-Reality-Anwendung zu entwickeln. Die eingesetzte Programmiersprache ist C#.
 
 ## [Vuforia](https://www.vuforia.com/)
-ist ein Softwareentwicklungs-Framework, dass sich in die Unity-Entwicklungsumgebung als Plug-In einfügen lässt. Sie stellte die Markererkennung bereit. 
+Vuforia ist ein Softwareentwicklungs-Framework, dass sich in die Unity-Entwicklungsumgebung als Plug-In einfügen lässt. Sie stellt die Markererkennung bereit. 
 
 # Datenbankwerkzeuge
 ## PHP Storm
+Dies ist eine Entwicklungsumgebung für die Programmiersprache PHP, welche im Projekt benutzt wird, um die dynamische Webschnittstelle des Udvide-Servers zu gestalten und die Anbindung an die Datenbank sicherzustellen. 
+
 ## MySQL-Workbench
+Hierbei handelt es sich um ein Datenbankmodellierungswerkzeug, das eingesetzt wird, um Entity-Relationship-Modelle zu erstellen, diese zu kommunizieren und zu ändern. 
 ## php-MyAdmin
+Die eigentliche Datenbank auf dem Adminserver wird mit der Webanwendung phpMyAdmin erstellt und administriert. 
 
 # Projektmanagementwerkzeuge
 ## Microsoft Project
