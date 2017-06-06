@@ -9,10 +9,10 @@ Vuforia ist ein Softwareentwicklungs-Framework, dass sich in die Unity-Entwicklu
 ## PHP Storm
 Dies ist eine Entwicklungsumgebung für die Programmiersprache PHP, welche im Projekt benutzt wird, um die dynamische Webschnittstelle des Udvide-Servers zu gestalten und die Anbindung an die Datenbank sicherzustellen. 
 
-## MySQL-Workbench
-Hierbei handelt es sich um ein Datenbankmodellierungswerkzeug, das eingesetzt wird, um Entity-Relationship-Modelle zu erstellen, diese zu kommunizieren und zu ändern. 
-## php-MyAdmin
-Die eigentliche Datenbank auf dem Adminserver wird mit der Webanwendung phpMyAdmin erstellt und administriert. 
+## [MySQL Workbench](https://www.mysql.com/de/products/workbench/)
+Hierbei handelt es sich um ein Datenbankmodellierungswerkzeug für SQL-Datenbanken, das eingesetzt wird, um Entity-Relationship-Modelle zu erstellen, diese zu kommunizieren und zu ändern. 
+## [phpMyAdmin](https://www.phpmyadmin.net/)
+Die eigentliche MySQL-Datenbank auf dem Adminserver wird mit der Webanwendung phpMyAdmin erstellt und administriert. 
 
 # Projektmanagementwerkzeuge
 ## Microsoft Project
