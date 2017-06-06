@@ -1,5 +1,5 @@
 # Mobile App
-1. Kerneigenschaft <br />
+1. Kerneigenschaft 
 * Ein Nutzer kann zu jedem Marker einen Informationseintrag abrufen. <br />
 Dieser kann beinhalten:
     * Bilder
