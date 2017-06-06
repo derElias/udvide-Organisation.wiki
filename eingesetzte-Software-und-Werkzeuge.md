@@ -16,6 +16,8 @@ Die eigentliche MySQL-Datenbank auf dem Adminserver wird mit der Webanwendung ph
 
 # Projektmanagementwerkzeuge
 ## Microsoft Project
+Diese Software wird eingesetzt, um das Projekt zu planen und zu steuern. Dabei werden Termine festgesetzt, die Ressourcen in Form der Arbeitszeit der Teammitglierder geplant und die Projektfortschritte überwacht.
+
 ## Microsoft Excel
 ## fhws cloud
 
