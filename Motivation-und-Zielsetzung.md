@@ -1,4 +1,4 @@
-# Zweck eines Rauminformationssystems mittels Augmented Reality
+# Nutzen eines Rauminformationssystems mittels Augmented Reality
 Büroräume werden häufig neu besetzt, ohne dass die Beschriftung an den Türen geändert werden. Besucher stehen außerhalb der Öffnungszeiten oft vor verschlossenen Türen ohne weitere Kontaktmöglichkeiten zu erhalten. 
 
 Ziel dieser Applikation ist es Besuchern in einer Augmented Reality Anwendung weiterführende Informationen zu den Büroeigner zukommen zu lassen. Darunter fallen beispielsweise:
