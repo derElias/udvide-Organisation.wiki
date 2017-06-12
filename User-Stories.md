@@ -1,7 +1,7 @@
 Rollen:
-    - Raumeigner
-    - Besucher
-    - Gebäudeverantwortlicher
+* Raumeigner
+* Besucher
+* Gebäudeverantwortlicher
 
 Als Besucher möchte ich:
 1. Namen des Büroeigners angezeigt bekommen
