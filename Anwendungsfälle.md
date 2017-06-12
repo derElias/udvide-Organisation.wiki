@@ -1,5 +1,3 @@
-[sdfa](# Marker scannen)
-
 # Marker scannen
 Kernaufgabe der Anwendung ist es zusätzliche Informationen zu mit Markern versehenen Objekten, beispielweise Bürotüren oder Exponate einer Ausstellung auf mobilen Androidgeräten anzuzeigen.
 
