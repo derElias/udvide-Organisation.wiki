@@ -15,5 +15,7 @@ Auf dem mobilen Androidgerät wird mittels der integrierten Kamera ein am jeweil
 
 [Architekturmodell](https://github.com/derElias/udvide-Organisation/blob/master/Udvide_Architecture.pdf)
 
+![Udvide Architecture](https://github.com/derElias/udvide-Organisation/blob/master/Udvide_Architecture_01.png)
+
 
 
