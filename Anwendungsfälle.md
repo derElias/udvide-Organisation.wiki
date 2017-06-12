@@ -1,3 +1,7 @@
+[Marker scannen](https://github.com/derElias/udvide-Organisation/wiki/Anwendungsf%C3%A4lle/_edit#Marker scannen)
+[Objekt anlegen](https://github.com/derElias/udvide-Organisation/wiki/Anwendungsf%C3%A4lle/_edit#Objekt anlegen)
+[Objektinformationen ändern](https://github.com/derElias/udvide-Organisation/wiki/Anwendungsf%C3%A4lle/_edit#Objektinformationen ändern)
+
 # Marker scannen
 Kernaufgabe der Anwendung ist es zusätzliche Informationen zu mit Markern versehenen Objekten, beispielweise Bürotüren oder Exponate einer Ausstellung auf mobilen Androidgeräten anzuzeigen.
 
