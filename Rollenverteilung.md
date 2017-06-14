@@ -1,7 +1,10 @@
 Rollen:
 * Gebäudeverantwortlicher
+verwaltet alle Objekte auf sämtlichen Karten, die seinem Gebäude zugeordnet sind.
 * Objetkeigner
+verwaltet sämtliche Informationen zu einem konkretem, ihm zugeordneten Ojekt.
 * Endnutzer
+erhält Informationen zu sämtlichen gescannten Objekten.
 
 Als Endnutzer kann ich: <br />
 ... Namen des Büroeigners angezeigt bekommen <br />
