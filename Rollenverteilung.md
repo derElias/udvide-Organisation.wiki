@@ -18,6 +18,8 @@ Als Gebäudeverantwortlicher kann ich: <br />
 ... Objekteigner anlegen <br />
 ... Exponate anlegen <br />
 ... Informationen anlegen und ändern <br />
+... Räume anlegen <br />
+... Karten einfügen <br />
 
 Als Objekteigner kann ich: <br />
 ... Informationen ändern 
