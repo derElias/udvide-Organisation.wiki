@@ -1,14 +1,14 @@
 Rollen:
-* Raumeigner
-* Besucher
 * Gebäudeverantwortlicher
+* Objetkeigner
+* Endnutzer
 
-Als Besucher möchte ich:
-1. Namen des Büroeigners angezeigt bekommen
-2. E-Mail-App mit Adresse des Büroeigners aufrufen 
-3. Sprechstunden des Büroeigners angezeigt bekommen
-4. Foto des Büroeigners angezeigt bekommen
-5. Videos eines Exponats angezeigt bekommen
+Als Endnutzer möchte ich: <\b>
+... Namen des Büroeigners angezeigt bekommen
+... E-Mail-App mit Adresse des Büroeigners aufrufen 
+... Sprechstunden des Büroeigners angezeigt bekommen
+... Foto des Büroeigners angezeigt bekommen
+... Videos eines Exponats angezeigt bekommen
 
 Als Gebäudeverantwortlicher möchte ich:
 1. einen Raum neu vergeben können
@@ -16,5 +16,5 @@ Als Gebäudeverantwortlicher möchte ich:
 3. Exponate anlegen können
 4. Informationen anlegen und ändern können
 
-Als Raumeigner möchte ich:
+Als Objekteigner möchte ich:
 1. Informationen ändern können
