@@ -1,9 +1,9 @@
 Rollen:
-* Gebäudeverantwortlicher
+* Gebäudeverantwortlicher <br />
 verwaltet alle Objekte auf sämtlichen Karten, die seinem Gebäude zugeordnet sind.
-* Objetkeigner
+* Objetkeigner <br />
 verwaltet sämtliche Informationen zu einem konkretem, ihm zugeordneten Ojekt.
-* Endnutzer
+* Endnutzer <br />
 erhält Informationen zu sämtlichen gescannten Objekten.
 
 Als Endnutzer kann ich: <br />
