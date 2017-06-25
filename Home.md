@@ -6,3 +6,4 @@ Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmie
 
 # Inhaltsverzeichnis
 1. [Motivation und Zielsetzung](https://github.com/derElias/udvide-Organisation/wiki/Motivation-und-Zielsetzung)
+2. [Vorgehensmodell](https://github.com/derElias/udvide-Organisation/wiki/Vorgehensmodell)
