@@ -9,6 +9,11 @@ Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmie
 2. [Projektteam](https://github.com/derElias/udvide-Organisation/wiki/Projektteam)
 3. [Vorgehensmodell](https://github.com/derElias/udvide-Organisation/wiki/Vorgehensmodell)
 4. [Eigenschaftenliste](https://github.com/derElias/udvide-Organisation/wiki/Eigenschaftenliste)
-5. [Architektur](https://github.com/derElias/udvide-Organisation/wiki/Architektur)
-6. [Architekturentscheidung](https://github.com/derElias/udvide-Organisation/wiki/Architekturentscheidung)
-7. [Anwendungsfälle](https://github.com/derElias/udvide-Organisation/wiki/Anwendungsf%C3%A4lle)
+5. [Rollen im System und Userstories](https://github.com/derElias/udvide-Organisation/wiki/Rollen-im-System-und-Userstories)
+6. [Anwendungsfälle](https://github.com/derElias/udvide-Organisation/wiki/Anwendungsf%C3%A4lle)
+7. [Architektur](https://github.com/derElias/udvide-Organisation/wiki/Architektur)
+8. [Architekturentscheidung](https://github.com/derElias/udvide-Organisation/wiki/Architekturentscheidung)
+9. [eingesetzte Software und Werkzeuge](https://github.com/derElias/udvide-Organisation/wiki/eingesetzte-Software-und-Werkzeuge)
+10. [Frameworkentscheidung](https://github.com/derElias/udvide-Organisation/wiki/Frameworkentscheidung)
+
+
