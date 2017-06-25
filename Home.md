@@ -17,5 +17,5 @@ Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmie
 10. [Frameworkentscheidung](https://github.com/derElias/udvide-Organisation/wiki/Frameworkentscheidung)
 11. [Aktualisierungsmethode](https://github.com/derElias/udvide-Organisation/wiki/Aktualisierungsmethode)
 12. [Qualitätssicherung](https://github.com/derElias/udvide-Organisation/wiki/Qualit%C3%A4tssicherung)
-
+12.1.
 
