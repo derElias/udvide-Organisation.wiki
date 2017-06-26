@@ -18,6 +18,6 @@ Als Gebäudeverantwortlicher kann ich: <br />
 ... Karten anlegen <br />
 
 Als Objekteigner kann ich: <br />
-... Objektinformationen ändern <br />
-... Maker erstellen <br />
-... Markerpostition ändern
+... Targets erstellen <br />
+... Targetpostition ändern <br />
+... Objektinformationen ändern 
