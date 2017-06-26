@@ -33,3 +33,19 @@ Diese Inhalte können sein:
 * Der Gebäudeverantwortliche kann zu jedem Objekt einen Objektbesitzer anlegen, ändern und löschen. 
 
 * Ein Objektbesitzer kann die Position des Marker für sein Objekt ändern.
+
+
+tbd:
+APP:
+Verlinkungen fallen weg
+Mail-to funktioniert nicht
+keine Bilder
+Richtext format
+keine map
+- History ist eingebaut
+
+webclient
+- keine Bilder, Verlinkungen
+- beliebig viele Gebäudekarten hinzufügen und bearbeiten
+- Objektbesitzer kann Informationen zu Objekten ändern
+
