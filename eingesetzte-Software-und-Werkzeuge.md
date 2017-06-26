@@ -37,7 +37,7 @@ Die Verwaltung des Quelltextes wie auch dieses Wiki, das als Projektdokumentatio
 ## [git](https://git-scm.com/)
 Die jeweiligen Quelltextdateien werden von jedem Teammitglied lokal gespeichert, vor jedem Meilenstein aktualisiert und anschließend mit dem github repository vereinigt.
 
-##[Unity Collaborate](https://unity3d.com/de/services/collaborate)
+## [Unity Collaborate](https://unity3d.com/de/services/collaborate)
 Version Control, welches für die entwicklung der mobilen App verwendet wurde
 
 ## [sourcetree](https://de.atlassian.com/software/sourcetree)
