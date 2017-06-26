@@ -18,19 +18,3 @@
 * Der Gebäudeverantwortliche kann zu jedem Objekt einen Objektbesitzer anlegen, ändern und löschen. 
 * Gebäudeverantwortliche und Objektbesitzer kann die Position des Marker für sein Objekt ändern.
 * beide können Informationen zu den Objekten ändern 
-
-
-tbd:
-APP:
-Verlinkungen fallen weg
-Mail-to funktioniert nicht
-keine Bilder
-Richtext format
-keine map
-- History ist eingebaut
-
-webclient
-- keine Bilder, Verlinkungen
-- beliebig viele Gebäudekarten hinzufügen und bearbeiten
-- Objektbesitzer kann Informationen zu Objekten ändern
-
