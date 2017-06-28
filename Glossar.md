@@ -10,7 +10,11 @@ interne Representation eines Markers durch ein Objekt sowohl in der Udvide-Daten
 * Map 
 interne Representation eines Stockwerks in einem Gebäude, in dem die Udvide-Anwendung eingesetzt wird durch ein Objekt in der Udvide-Datenbank
 
-Objektverantwortlicher
+* Objektverantwortlicher
+Benutzerkonto des Udvide-Webinterfaces mit Administratorrechten, das sowohl zur Erstellung, Rechtevergabe und Löschen anderer Benutzerkonten, als auch zum Erstellen, Ändern und Löschen von Markern und deren Informationsobjekten eingesetzt werden kann
+
+* Informationsobjekt
+interne Representation einer Informationstextes, der zu einem oder mehreren 
 
 Gebäudeverantwortlicher
 
