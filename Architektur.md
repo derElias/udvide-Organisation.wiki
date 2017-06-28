@@ -11,7 +11,9 @@ Auf dem mobilen Androidgerät wird mittels der integrierten Kamera ein am jeweil
 
 2.1. Dieser wird von mobilem Vuforia Client erkannt, welcher daraufhin die Identifikationsnummer des Markers aus der Vuforia-Cloud lädt und an die udvide-Mobilapplikation weiterreicht.
 
-2.2. Letztere lädt nun das zugehörige Informationsobjekt aus dem Udvide-Webserver und zeigt die entsprechenden Informationen auf dem Display als 3D Objekt
+2.2. Letztere lädt nun das zugehörige Informationsobjekt aus dem Udvide-Webserver und zeigt die entsprechenden Informationen auf dem Display als 2D-Objekt
+
+Die mobile Anwendung tritt dabei sowohl gegenüber dem Vuforia Webservice, als auch gegenüber dem Udvide-Webserver als Client in einer Client-Server-Architektur auf. Sie stellt Anfragen an die Server, welche mit Representationen der entsprechenden Ressource antworten.
 
 ![Udvide Architecture](https://github.com/derElias/udvide-Organisation/blob/master/Udvide_Architecture_01.png)
 
