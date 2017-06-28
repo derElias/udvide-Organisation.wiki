@@ -8,7 +8,7 @@ Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmie
 1. [Motivation und Zielsetzung](https://github.com/derElias/udvide-Organisation/wiki/Motivation-und-Zielsetzung)
 2. [Projektteam](https://github.com/derElias/udvide-Organisation/wiki/Projektteam)
 3. [Vorgehensmodell](https://github.com/derElias/udvide-Organisation/wiki/Vorgehensmodell)
-4. [Eigenschaftenliste](https://github.com/derElias/udvide-Organisation/wiki/Eigenschaftenliste)
+4. [Featurelist](https://github.com/derElias/udvide-Organisation/wiki/Featurelist)
 5. [Rollen im System und Userstories](https://github.com/derElias/udvide-Organisation/wiki/Rollen-im-System-und-Userstories)
 6. [Anwendungsfälle](https://github.com/derElias/udvide-Organisation/wiki/Anwendungsf%C3%A4lle)
 7. [Architektur](https://github.com/derElias/udvide-Organisation/wiki/Architektur) <br />
