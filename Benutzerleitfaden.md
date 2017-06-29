@@ -14,7 +14,7 @@ Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem
 
 ![History](https://github.com/derElias/udvide-Organisation/blob/master/History.png)
 
-* Die archivierten Informationsobjekte lassen sich separat löschen.
+* Die archivierten Informationsobjekte lassen sich separat durch Druck auf das Mülleimersymbol löschen. Vor der entgültigen Entfernung des Informationstextes wird der Benutzer gefragt, ob er die Information zu dem Objekt mit dem ausgewählten Titel wirklich löschen möchte.
 
 ![History Delete](https://github.com/derElias/udvide-Organisation/blob/master/History_Delete_Window.png)
 
