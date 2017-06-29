@@ -1,5 +1,3 @@
-[<div align="right">Motivation und Zielsetzung</div>](https://github.com/derElias/udvide-Organisation/wiki/Motivation-und-Zielsetzung)
-
 # Willkommen im Udvide Organisations Wiki
 
 Dieses Repository richtet sich an potentielle Kunden sowie Projektleiter, die dieses Projekt evtl. weiterführen. Tiefergehende technische Dokumentationen entnehmen Sie bitte den jeweiligen Repositories des [Clients](https://github.com/derElias/udvide-Client/wiki) und des [Servers](https://github.com/derElias/udvide-Server/wiki).
@@ -26,3 +24,5 @@ Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmie
 
 # Abbildungsverzeichnis
 to be done
+
+[<div align="right">Motivation und Zielsetzung</div>](https://github.com/derElias/udvide-Organisation/wiki/Motivation-und-Zielsetzung)
