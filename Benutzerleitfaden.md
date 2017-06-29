@@ -10,7 +10,7 @@ Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem
 
 ![Marker Scanned](https://github.com/derElias/udvide-Organisation/blob/master/Marker_Scanned.png)
 
-* Durch Druck auf den History-Button können Informationen zu den zuletzt gescannten Objekten ausgewählt und erneut eingesehen werden. 
+* Durch Druck auf den History-Button können Informationen zu den zuletzt gescannten Objekten anhand deren Titel ausgewählt und erneut eingesehen werden. 
 
 ![History](https://github.com/derElias/udvide-Organisation/blob/master/History.png)
 
