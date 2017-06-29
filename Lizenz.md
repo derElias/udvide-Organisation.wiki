@@ -5,4 +5,6 @@ erlaubt ist weiterhin:
 * private Nutzung
 * Vertrieb
 * Modifikation des Quellcodes
-Dabei ist in jeden Fall die Lizenz zu übernehmen und die Urheberschaft anzugeben. Es weder eine Garantie für die Funktionalität des Quellcodes noch eine Haftung für evtl. durch die Nutzung entstandenen Schäden übernommen. 
+
+Dabei ist in jeden Fall die Lizenz zu übernehmen und die Urheberschaft anzugeben. <br />
+Es weder eine Garantie für die Funktionalität des Quellcodes noch eine Haftung für evtl. durch die Nutzung entstandenen Schäden übernommen. 
