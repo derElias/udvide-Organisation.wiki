@@ -1,4 +1,4 @@
-<div align="right">rechtsbündig</div>
+[<div align="right">Motivation und Zielsetzung</div>](https://github.com/derElias/udvide-Organisation/wiki/Motivation-und-Zielsetzung)
 
 # Willkommen im Udvide Organisations Wiki
 
