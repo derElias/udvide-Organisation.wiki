@@ -7,7 +7,7 @@ Dieses Repository richtet sich an potentielle Kunden sowie Projektleiter, die di
 Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmierprojekts im Sommersemester an der Fachhochschule Würzburg-Schweinfurt erstellt wird. Es stellt moderne Augmented-Reality-Anwendung dar, die es Nutzern ermöglicht, Informationen zu Objekten in ihrer unmittelbaren Nähe mittels einer mobilen Androidapplikation zu erhalten. <br /> Mögliche Anwendungsgebiete sind dabei der Einsatz in öffentlichen Institutionen, Bürogebäuden, Museen und Ausstellungen.
 
 # Inhaltsverzeichnis
-1. [Motivation und Zielsetzung](https://github.com/derElias/udvide-Organisation/wiki/Motivation-und-Zielsetzung)
+1. [Motivation und Zielsetzung](https://github.com/derElias/udvide-Organisation/wiki/1.Motivation-und-Zielsetzung)
 2. [Featurelist](https://github.com/derElias/udvide-Organisation/wiki/Featurelist)
 3. [Projektteam](https://github.com/derElias/udvide-Organisation/wiki/Projektteam)
 4. [Vorgehensmodell](https://github.com/derElias/udvide-Organisation/wiki/Vorgehensmodell) <br />
