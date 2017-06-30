@@ -1,3 +1,5 @@
+[zurück zu: Qualitätssicherung](https://github.com/derElias/udvide-Organisation/wiki/Qualit%C3%A4tssicherung)  
+
 to be done
 
 # mobile Android Anwendung
@@ -19,3 +21,5 @@ Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem
 ![History Delete](https://github.com/derElias/udvide-Organisation/blob/master/History_Delete_Window.png)
 
 # Webschnittstelle
+
+[<div align="right">weiter zu: Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)
