@@ -1,3 +1,5 @@
+[zurück zu: Anwendungsfälle](https://github.com/derElias/udvide-Organisation/wiki/Anwendungsf%C3%A4lle)  
+
 Udvide gliedert sich in in zwei Komponenten: 
 
 [1. Der Udvide-Webserver](https://github.com/derElias/udvide-Server/wiki)<br />
@@ -18,5 +20,5 @@ Die mobile Anwendung tritt dabei sowohl gegenüber dem Vuforia Webservice, als a
 
 ![Udvide Architecture](https://github.com/derElias/udvide-Organisation/blob/master/Udvide_Architecture_01.png)
 
-
+[<div align="right">weiter zu: Architekturentscheidung](https://github.com/derElias/udvide-Organisation/wiki/Architekturentscheidung)
 
