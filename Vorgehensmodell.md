@@ -1,5 +1,4 @@
 [zurück zu: Projektteam](https://github.com/derElias/udvide-Organisation/wiki/Projektteam/_edit)  
-
 # Scrum
 In einem zu Beginn durchgeführten **Kick Off Meeting** einigten sich die Projektgruppe auf das Vorgehensmodell des Projektmanagements **Scrum**. 
 
