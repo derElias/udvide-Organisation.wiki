@@ -1,3 +1,5 @@
+[zurück zu: Vorgehensmodell](https://github.com/derElias/udvide-Organisation/wiki/Vorgehensmodell)  
+
 Rollen:
 * Gebäudeverantwortlicher <br />
 verwaltet alle Objekte auf sämtlichen Karten, die seinem Gebäude zugeordnet sind.
@@ -21,3 +23,5 @@ Als Objekteigner kann ich: <br />
 ... Targets erstellen <br />
 ... Targetpostition ändern <br />
 ... Objektinformationen ändern 
+
+[<div align="right">weiter zu: Anwendungsfälle](https://github.com/derElias/udvide-Organisation/wiki/Anwendungsf%C3%A4lle)
