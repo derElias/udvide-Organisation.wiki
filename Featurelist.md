@@ -20,3 +20,5 @@
 * Der Gebäudeverantwortliche kann zu jedem Objekt einen Objektbesitzer anlegen, ändern und löschen. 
 * Gebäudeverantwortliche und Objektbesitzer kann die Position des Marker für sein Objekt ändern.
 * beide können Informationen zu den Objekten ändern 
+
+[<div align="right">weiter zu: Projektteam](https://github.com/derElias/udvide-Organisation/wiki/Projektteam)
