@@ -1,3 +1,5 @@
+[zurück zu: Architektur](https://github.com/derElias/udvide-Organisation/wiki/Architektur/_edit)  
+
 Neben unserer gewählten Anwendungsarchitektur mit Einbeziehung des Vuforia Cloud Servers stand uns eine [konkurrierende Architektur](https://github.com/derElias/udvide-Organisation/blob/master/AlternativeArchitecture.pdf) mit einer lokalen Speicherung aller Markerobjekte auf dem mobilen Endgerät zur Auswahl.
 Dabei erkennt der mobile vuforia Klient einen Marker, und lädt zugehörigen Informationen direkt aus einer Datei mit allem Informationsobjekten des aktuellen Gebäudes aus dem lokalen Speicher des mobilen Geräts. 
 
@@ -14,3 +16,5 @@ Mit der letztlich [gewählte Architektur](https://github.com/derElias/udvide-Org
 * müssen nur wirklich vom Benutzer gescannte Objekte vom Udvide-Webserver geladen werden.
 * wird der lokale Cache mit gescannten Markerobjekte auf dem mobilen Endgerät klein gehalten.
 * kann die gut dokumentierte Programmierschnittstelle zur Anwendungsprogrammierung des Vuforia Web Services genutzt werden.
+
+[<div align="right">weiter zu: Benutzerinteraktionen](https://github.com/derElias/udvide-Organisation/wiki/Benutzerinteraktionen)
