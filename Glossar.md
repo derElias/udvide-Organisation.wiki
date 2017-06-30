@@ -1,3 +1,5 @@
+[zurück zu: Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)  
+
 * Marker <br />
 Selbsterstellte oder automatisch generierte Markierung auf Papier, die an einem Objekt angebracht wird
 
