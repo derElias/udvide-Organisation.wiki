@@ -1,4 +1,4 @@
-[<div align="left">zurück: Inhaltsverzeichnis](https://github.com/derElias/udvide-Organisation/wiki) 
+[<div align="left">zurück zu: Inhaltsverzeichnis](https://github.com/derElias/udvide-Organisation/wiki) 
 
 # Nutzen eines Rauminformationssystems mittels Augmented Reality
 Büroräume werden häufig neu besetzt, ohne dass die Beschriftung an den Türen geändert werden. Besucher stehen außerhalb der Öffnungszeiten oft vor verschlossenen Türen ohne weitere Kontaktmöglichkeiten zu erhalten. 
@@ -20,4 +20,4 @@ Die Anwendung kann verwendet werden, um Informationen zu Exponaten einer Ausstel
 # Abgrenzung zu anderen Projekten
 Es ist nicht Ziel des Projekts eine Augmented Reality Anwendung zu erstellen, die es ermöglicht Objekte ohne eigenen Marker, etwa durch Methoden des Computer Vision, zu erkennen. Auch sollen nicht Teile des Objekts, wie beispielsweise Schriftzüge, als Marker genutzt werden. Die Objekte werden nicht anhand ihrer Koordinaten erkannt. 
 
-[<div align="right">weiter: Featurelist](https://github.com/derElias/udvide-Organisation/wiki/Featurelist)
+[<div align="right">weiter zu: Featurelist](https://github.com/derElias/udvide-Organisation/wiki/Featurelist)
