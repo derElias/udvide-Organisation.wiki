@@ -1,4 +1,4 @@
-[<div align="left">zurück zu: Featurelist](https://github.com/derElias/udvide-Organisation/wiki/Featurelist)  <br />
+[zurück zu: Featurelist](https://github.com/derElias/udvide-Organisation/wiki/Featurelist)  
 
 Das Projektteam setzt sich ausschließlich aus Mitarbeitern und Studenten der Fachhochschule Würzburg-Schweinfurt zusammen.
 Verantwortlich für die einzelnen Softwarekomponenten sind die Studenten:
