@@ -1,3 +1,5 @@
+[<div align="left">zurück zu: Featurelist](https://github.com/derElias/udvide-Organisation/wiki/Featurelist) 
+
 Das Projektteam setzt sich ausschließlich aus Mitarbeitern und Studenten der Fachhochschule Würzburg-Schweinfurt zusammen.
 Verantwortlich für die einzelnen Softwarekomponenten sind die Studenten:
 
@@ -8,3 +10,5 @@ Verantwortlich für die einzelnen Softwarekomponenten sind die Studenten:
 * Lukas Ziegler - udvide-Server, Scrum-Master, Datenbank und Dokumentation
 
 betreut werden sie dabei durch den wissenschaftlichen Mitarbeiter M.Sc. Toni Fetzer, der als Product Owner fungiert.
+
+[<div align="right">weiter zu: Vorgehensmodell](https://github.com/derElias/udvide-Organisation/wiki/Vorgehensmodell)
