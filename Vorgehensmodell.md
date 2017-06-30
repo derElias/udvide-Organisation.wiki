@@ -19,4 +19,4 @@ In unregelmäßigen Abständen veranstaltet das Team **Projekttage** an denen nu
 # Pair Programming
 Um Verständigungsproblemen durch unterschiedliche Vorkenntnisse aus dem Weg zu gehen setzt insbesondere das Entwicklerteam des Webservers die agile Methode der Paarprogrammierung ein. Dabei einigt sich das Team auf ein Vorgehen anhand eines UML-Diagramms, dass zusammen am Whiteboard entwickelt wird. Anschließend beginnt ein Teammitglied mit der Codierung während es von einem anderen unterstützt und kontrolliert wird. Auftretende Schwierigkeiten werden im Gespräch gelöst. Die Rollenverteilung wird je nach Aufgabe neu gewählt, da die Mitglieder unterschiedlich spezialisiert sind. So kann das Risiko von Implementierungsfehlern verringert werden und es findet ein Wissenstransfer innerhalb der Gruppe statt.
 
-[<div align="right">weiter zu: Vorgehensmodell](https://github.com/derElias/udvide-Organisation/wiki/Vorgehensmodell)
+[<div align="right">weiter zu: Rollen-im-System-und-Userstories](https://github.com/derElias/udvide-Organisation/wiki/Rollen-im-System-und-Userstories)
