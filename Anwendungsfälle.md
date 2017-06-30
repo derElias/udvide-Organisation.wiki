@@ -1,3 +1,5 @@
+[zurück zu: Rollen im System und Userstories](https://github.com/derElias/udvide-Organisation/wiki/Rollen-im-System-und-Userstories/_edit)  
+
 1. [Marker scannen](https://github.com/derElias/udvide-Organisation/wiki/Anwendungsf%C3%A4lle#marker-scannen)
 2. [Objekt anlegen](https://github.com/derElias/udvide-Organisation/wiki/Anwendungsf%C3%A4lle#objekt-anlegen)
 3. [Objektinformationen ändern](https://github.com/derElias/udvide-Organisation/wiki/Anwendungsf%C3%A4lle#objektinformationen-%C3%A4ndern)
@@ -19,3 +21,5 @@ Zu jedem Ojbekt muss ein Marker zugeordnet werden. Dieser kann entweder vom Benu
 Die zusätzlichen Informationen eines Objekts werden in dessen Lebenszyklus voraussichtlich mehrfach geändert. Damit nicht jedesmal ein neuer Marker erstellt und angebracht werden muss, ist es nötig, die Informationen, welche mit einem Marker verknüpft sind getrennt zu ändern. Dabei kann ein Objekt- oder Gebäudeverantwortlicher Texte, Bilder und Links zu Webseiten oder E-Mailadressen hinzufügen. <br />
 
 ![](https://github.com/derElias/udvide-Organisation/blob/master/Informationen_aendern_01.png)
+
+[<div align="right">weiter zu: Architektur](https://github.com/derElias/udvide-Organisation/wiki/Architektur)
