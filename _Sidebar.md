@@ -18,6 +18,7 @@ an der Fachhochschule <br /> Würzburg-Schweinfurt
 * [Benutzerleitfaden](https://github.com/derElias/udvide-Organisation/wiki/Benutzerleitfaden)
   * [mobile Android Anwendung](https://github.com/derElias/udvide-Organisation/wiki/Benutzerleitfaden#mobile-android-anwendung)
   * [Webschnittstelle](https://github.com/derElias/udvide-Organisation/wiki/Benutzerleitfaden#webschnittstelle)
+* [FAQ](https://github.com/derElias/udvide-Organisation/wiki/Frequently-Asked-Questions)
 * [Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)
 * [Glossar](https://github.com/derElias/udvide-Organisation/wiki/Glossar)
  
