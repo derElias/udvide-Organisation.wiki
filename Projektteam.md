@@ -11,4 +11,6 @@ Verantwortlich für die einzelnen Softwarekomponenten sind die Studenten:
 
 betreut werden sie dabei durch den wissenschaftlichen Mitarbeiter M.Sc. Toni Fetzer, der als Product Owner fungiert.
 
+![Verantwortlichkeiten](https://github.com/derElias/udvide-Organisation/blob/master/Verantwortlichkeiten.png)
+
 [<div align="right">weiter zu: Vorgehensmodell](https://github.com/derElias/udvide-Organisation/wiki/Vorgehensmodell)
