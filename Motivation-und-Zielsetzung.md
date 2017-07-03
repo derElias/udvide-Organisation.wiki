@@ -8,7 +8,7 @@ Ziel dieser Applikation ist es Besuchern in einer Augmented Reality Anwendung we
 * Stelle
 * Telefonnummer
 * E-Mail-Adresse
-* Beschreibung
+* Beschreibung der Tätigkeit
 * Zuständigkeitsgebiet
 * Sprechstunden
     
