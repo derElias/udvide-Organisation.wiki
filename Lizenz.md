@@ -1,4 +1,4 @@
-[zurück zu: Benutzerleitfaden](https://github.com/derElias/udvide-Organisation/wiki/Benutzerleitfaden)  
+[zurück zu: FAQ](https://github.com/derElias/udvide-Organisation/wiki/Frequently-Asked-Questions)  
 
 Sowohl die Udvide-Mobilanwendung als auch der Udvide-Webserver erscheinen unter der unveränderten [x11-Lizenz](https://opensource.org/licenses/mit-license.php), welche vom Massachusetss Institue of Technology definiert wurde. 
 Der Quelltext kann in den jeweiligen github-Repositories eingesehen und heruntergeladen werden. Die Wiederverwendung ist dabei erlaubt und erwünscht. 
