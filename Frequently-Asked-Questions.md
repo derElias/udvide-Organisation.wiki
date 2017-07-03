@@ -12,3 +12,5 @@ Nein, die Erkennung eines Objekts ohne Marker war von Beginn an nicht Teil der A
 Für zukünftige Weiterentwicklungen bietet sich das Scannen von Schrift als Markerersatz an. Weiterhin ist das Hinzufügen weiterer, nicht textbasierter Inhalte wie Bilder oder Videos im Contentmanagementsystem anstrebenswert.
 6. Wo kann ich einen Marker bekommen? <br />
 Ein Marker kann im Udvide-Webinterface generiert und auf einem gewöhnlichen Drucker ausgedruckt werden. 
+
+[<div align="right">weiter zu: Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)
