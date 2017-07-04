@@ -23,8 +23,9 @@ Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmie
 13.1. [mobile Android Anwendung](https://github.com/derElias/udvide-Organisation/wiki/Benutzerleitfaden#mobile-android-anwendung) <br />
 13.2. [Webschnittstelle](https://github.com/derElias/udvide-Organisation/wiki/Benutzerleitfaden#webschnittstelle)
 14. [FAQ](https://github.com/derElias/udvide-Organisation/wiki/Frequently-Asked-Questions)
-15. [Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)
-16. [Glossar](https://github.com/derElias/udvide-Organisation/wiki/Glossar)
+15. [Projektverlauf](https://github.com/derElias/udvide-Organisation/wiki/Projektverlauf)
+16. [Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)
+17. [Glossar](https://github.com/derElias/udvide-Organisation/wiki/Glossar)
 
 
 # Abbildungsverzeichnis
