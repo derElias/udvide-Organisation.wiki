@@ -5,3 +5,5 @@
 ![Gantt Chart](https://github.com/derElias/udvide-Organisation/blob/master/udvide_gantt_resourcen_01.png)
 
 [Gantt Chart](https://github.com/derElias/udvide-Organisation/blob/master/udvide_gantt_resourcen.pdf)
+
+![pdf](https://github.com/derElias/udvide-Organisation/blob/master/udvide_gantt_resourcen.pdf)
