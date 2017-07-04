@@ -21,5 +21,6 @@ an der Fachhochschule <br /> Würzburg-Schweinfurt
   * [Webschnittstelle](https://github.com/derElias/udvide-Organisation/wiki/Benutzerleitfaden#webschnittstelle)
 * [FAQ](https://github.com/derElias/udvide-Organisation/wiki/Frequently-Asked-Questions)
 * [Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)
+* [Projektverlauf](https://github.com/derElias/udvide-Organisation/wiki/Projektverlauf)
 * [Glossar](https://github.com/derElias/udvide-Organisation/wiki/Glossar)
  
