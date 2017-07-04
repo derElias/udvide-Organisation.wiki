@@ -1,4 +1,4 @@
-[zurück zu: Featurelist](https://github.com/derElias/udvide-Organisation/wiki/Featurelist)  
+[zurück zu: Stretchgoals](https://github.com/derElias/udvide-Organisation/wiki/Stretchgoals)  
 
 Das Projektteam setzt sich ausschließlich aus Mitarbeitern und Studenten der Fachhochschule Würzburg-Schweinfurt zusammen.
 Verantwortlich für die einzelnen Softwarekomponenten sind die Studenten:
