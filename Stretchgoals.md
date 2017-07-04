@@ -1,7 +1,3 @@
-Stretchgoals
-
-Scannen von Schrift als Markerersatz an. Weiterhin ist das Hinzufügen weiterer, nicht textbasierter Inhalte wie Bilder oder Videos im Contentmanagementsystem 
-
 # Mobile App
 * Beschriftung auf Objekten als Marker erkennen 
 * Bilder und Videos nach dem Scannen automatisch anzeigen 
