@@ -1,6 +1,6 @@
 [zurück zu: Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)  
 
-### Endnutzer <br />
+### Endnutzer 
 Nutzer der Udvide-Mobilanwendung auf einem Androidgerät
 
 ### Gebäudeverantwortlicher <br />
