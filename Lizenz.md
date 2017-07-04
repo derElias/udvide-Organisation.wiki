@@ -11,4 +11,4 @@ erlaubt ist weiterhin:
 Dabei ist in jeden Fall die Lizenz zu übernehmen und die Urheberschaft anzugeben. <br />
 Es weder eine Garantie für die Funktionalität des Quellcodes noch eine Haftung für evtl. durch die Nutzung entstandenen Schäden übernommen. 
 
-[<div align="right">weiter zu: Glossar](https://github.com/derElias/udvide-Organisation/wiki/Glossar)
+[<div align="right">weiter zu: Projektverlauf](https://github.com/derElias/udvide-Organisation/wiki/Projektverlauf)
