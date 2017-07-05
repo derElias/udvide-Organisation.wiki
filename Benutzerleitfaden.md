@@ -14,7 +14,7 @@ Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem
 
 * Durch Druck auf den **History-Button** können Informationen zu den zuletzt gescannten Objekten anhand deren Titel ausgewählt und erneut eingesehen werden. 
 
-![History](https://github.com/derElias/udvide-Organisation/blob/master/History_klein.png)
+
 
 * Die archivierten Informationsobjekte lassen sich separat durch Druck auf das **Mülleimersymbol** löschen. Vor der entgültigen Entfernung des Informationstextes wird der Benutzer gefragt, ob er die Information zu dem Objekt mit dem ausgewählten Titel wirklich löschen möchte.
 
