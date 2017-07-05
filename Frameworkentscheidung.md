@@ -20,4 +20,4 @@ Weiterhin ist die Zahl der monatlichen Markerscans auf eintausend und die Anzahl
 
 Da die Begrenzungen voraussichtlich nicht den Umfang unseres Projektes einschränken und die Programmierschnittstelle des vuforia Cloud Servers gut dokumentiert ist, überwogen für uns die Vorteile des vuforia Frameworks. Zudem halten wir es für günstig uns im Rahmen unserer Ausbildung mit einem verbreiteten Programmiergerüst zu beschäftigen. Mit vuforia wurden bereits [20 000 Anwendungen](http://www.virtual-reality-magazin.de/augmented-reality-plattform-fuer-unternehmen-verbessert) für mobile Geräte entwickelt. Somit ist das Framework am Markt etabliert und von potentiellen Kunden akzeptiert. 
 
-[<div align="right">weiter zu: Aktualisierungsmethode](https://github.com/derElias/udvide-Organisation/wiki/Aktualisierungsmethode)
+[<div align="right">weiter zu: Quellcodeaktualisierung](https://github.com/derElias/udvide-Organisation/wiki/Quellcodeaktualisierung)
