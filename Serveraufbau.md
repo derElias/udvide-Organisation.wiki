@@ -3,6 +3,8 @@
 # LAMP
 Der Udvide Webserver ist ein sogenanntes LAMPP-System. Das heißt er setzt auf eine Softwarkombination aus dem Betriebssystem Linux (hier Ubuntu Server) und den Webserver Apache2 auf dem ein MySQL Datenbanksystem zum Einsatz kommt. Die Kommunikation zwsichen Webserver und Datenbank wird durch einen PHP-Skriptinterpreter realisiert.
 
+Für eine detailiertere Beschreibung einschließlich der eingesetzten Software, siehe [Serverstructure](https://github.com/derElias/udvide-Server/wiki/Serverstructure)
+
 # 3-Tier-Architektur
 Beim Aufbau des Servers kam eine Drei-Tier-Architektur zum Einsatz. Diese besteht aus folgenden Schichten:
 ### Anwenderschicht
