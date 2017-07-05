@@ -14,4 +14,6 @@ Die mittlere Schicht beherbergt das Content-Management-System, das sämtliche Ta
 ### Datenschicht 
 Darunter liegt die relationale Udvide Datenbank, welche alle Objekte verwaltet und bei Bedarf der Geschäftslogik zur Verfügung stellt. 
 
+![3_Tier](https://github.com/derElias/udvide-Organisation/blob/master/3_Tier.png)
+
 [<div align="right">weiter zu: eingesetzte Software und Werkzeuge](https://github.com/derElias/udvide-Organisation/wiki/eingesetzte-Software-und-Werkzeuge)
