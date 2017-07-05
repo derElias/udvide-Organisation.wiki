@@ -6,7 +6,7 @@ to be done
 Die mobile Applikation steht für Nutzer frei zur Verfügung. Sie ermöglicht das Einblenden zusätzlicher Informationen zu Objekten, wie Bürotüren, Hinweisschildern oder Exponaten in Ausstellungen. 
 Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem Androidgerät gescannt werden.
 * Nach öffenen der Udvide-Anwendung, wird automatisch die Kamera aktiviert. Zum Scannen eines **Marker**s muss die Kamera auf diesen gerichtet werden. Die Anwendung fokusiert diesen automatisch und blendet die zugeordneten Informationen ein. 
-* Um die Sicht auf den Markter zu verbessern, lässt sich auf Knopfdruck auf das **Glühbirnensymbol** ein eingebautes Blitzlicht im Gerät als Beleuchtung verwenden. 
+* Um die Sicht auf den Marker zu verbessern, lässt sich auf Knopfdruck auf das **Glühbirnensymbol** ein eingebautes Blitzlicht im Gerät als Beleuchtung verwenden. 
 
 ![Scanning a Marker](https://github.com/derElias/udvide-Organisation/blob/master/Scanning_a_Marker_klein.png)
 
