@@ -22,4 +22,12 @@ Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem
 
 # Webschnittstelle
 
+## Benutzer anlegen
+
+## Marker erstellen
+
+## Objekt erzeugen
+
+
+
 [<div align="right">weiter zu: Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)
