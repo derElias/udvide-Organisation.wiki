@@ -4,6 +4,9 @@
 ## [Unity Grafikengine](https://unity3d.com/de/learn/tutorials/topics/virtual-reality)
 Dabei handelt es sich um eine Entwicklungsumgebung für grafisch anspruchsvolle Anwendungen. Sie wird genutzt, um die mobile Augmented-Reality-Anwendung zu entwickeln. Die eingesetzte Programmiersprache ist C#.
 
+## [Visual Studio](https://www.visualstudio.com/de/)
+Die Entwicklungsumgebung von Microsoft wird für das schreiben der C# Scripte für die Unity-engine benutzt
+
 ## [Vuforia](https://www.vuforia.com/)
 Vuforia ist ein Softwareentwicklungs-Framework, dass sich in die Unity-Entwicklungsumgebung als Plug-In einfügen lässt. Sie stellt die Markererkennung bereit. 
 
@@ -43,7 +46,6 @@ Die jeweiligen Quelltextdateien werden von jedem Teammitglied lokal gespeichert,
 Zum Aktualisiern der Quelltextdatenbanken wird das Quellcodeverwaltungswerkzeug Sourcetree verwendet. Dieses bietet eine grafische Oberfläche, in der Quellcode vom Server geholt und auf den Server geladen, sowie Abzweigungen des Projekts erstellt und wieder zusammengeführt werden. 
 
 ## [Unity Collaborate](https://unity3d.com/de/services/collaborate)
-Version Control, welches für die entwicklung der mobilen App verwendet wurde
-verwendete IDE's: Visual Studio und Mono Develop
+In Unity integriertes Version Control, welches für die entwicklung der mobilen App verwendet wurde  
 
 [<div align="right">weiter zu: Frameworkentscheidung](https://github.com/derElias/udvide-Organisation/wiki/Frameworkentscheidung)
