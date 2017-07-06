@@ -4,8 +4,8 @@ Das Projektteam setzt sich ausschließlich aus Mitarbeitern und Studenten der Fa
 Verantwortlich für die einzelnen Softwarekomponenten sind die Studenten:
 
 * Elias Riedel - Webinterface des udvide-Servers
-* Nicolae Ababei - mobiler Client und Kommunikation zur Vuforia-Cloud
-* Siegfried Sehne - mobiler Client und Kommunikation zum udvide-Server
+* Nicolae Ababei - mobiler Client, speziell die Schnittstellen
+* Siegfried Sehne - mobiler Client, speziell die History
 * Simon Janssen - udvide-Server und Kommunikation zur Vuforia-Cloud
 * Lukas Ziegler - udvide-Server, Scrum-Master, Datenbank und Dokumentation
 
