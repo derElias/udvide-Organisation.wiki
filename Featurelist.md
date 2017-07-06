@@ -5,7 +5,7 @@
 * Ein Nutzer kann zu jedem Marker einen textuellen Informationseintrag abrufen. <br />
 
 2. wichtige Eigenschaften <br />
-* Ein Nutzer kann Informationen zu bereits abgetasteten Markern, sowie deren Position in einer History einsehen.
+* Ein Nutzer kann die Informationen zu jedem bereits abgetasteten Marker in einer History einsehen.
 
 # Webclient
 1. Kerneigenschaften <br />
