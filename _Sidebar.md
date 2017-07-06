@@ -14,7 +14,7 @@ an der Fachhochschule <br /> Würzburg-Schweinfurt
   * [Serveraufbau](https://github.com/derElias/udvide-Organisation/wiki/Serveraufbau)
 * [Eingesetzte Software und Werkzeuge](https://github.com/derElias/udvide-Organisation/wiki/eingesetzte-Software-und-Werkzeuge)
 * [Frameworkentscheidung](https://github.com/derElias/udvide-Organisation/wiki/Frameworkentscheidung)
-* [Aktualisierungsmethode](https://github.com/derElias/udvide-Organisation/wiki/Aktualisierungsmethode)
+* Aktualisierungsmethode
 * [Qualitätssicherung](https://github.com/derElias/udvide-Organisation/wiki/Qualit%C3%A4tssicherung)
 * [Benutzerleitfaden](https://github.com/derElias/udvide-Organisation/wiki/Benutzerleitfaden)
   * [mobile Android Anwendung](https://github.com/derElias/udvide-Organisation/wiki/Benutzerleitfaden#mobile-android-anwendung)
