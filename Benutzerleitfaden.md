@@ -21,9 +21,20 @@ Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem
 # Webschnittstelle
 
 ### am Webinterface anmelden
-
 ![Login](https://github.com/derElias/udvide-Organisation/blob/master/Login.png)
 
+### Übersicht für Gebäudeverantwortlichen
+[AdminMainView](https://github.com/derElias/udvide-Organisation/blob/master/AdminMainView.png)
+
+![login fail](https://github.com/derElias/udvide-Organisation/blob/master/LoginFail.png)
+
+![MapUpdateWindow](https://github.com/derElias/udvide-Organisation/blob/master/MapUpdateWindow.png)
+
+![SelectingMap](https://github.com/derElias/udvide-Organisation/blob/master/SelectingMap.png)
+
+![TargetCreation](https://github.com/derElias/udvide-Organisation/blob/master/TargetCreation.png)
+
+![EditorView](https://github.com/derElias/udvide-Organisation/blob/master/EditorView.png)
 
 
 [<div align="right">weiter zu: Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)
