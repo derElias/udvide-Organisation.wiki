@@ -17,7 +17,7 @@ Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmie
 7.3. [Serveraufbau](https://github.com/derElias/udvide-Organisation/wiki/Serveraufbau) <br />
 9. [eingesetzte Software und Werkzeuge](https://github.com/derElias/udvide-Organisation/wiki/eingesetzte-Software-und-Werkzeuge)
 10. [Frameworkentscheidung](https://github.com/derElias/udvide-Organisation/wiki/Frameworkentscheidung)
-11. [Aktualisierungsmethode](https://github.com/derElias/udvide-Organisation/wiki/Aktualisierungsmethode)
+11. [Quellcodeaktualisierung](https://github.com/derElias/udvide-Organisation/wiki/Quellcodeaktualisierung)
 12. [Qualitätssicherung](https://github.com/derElias/udvide-Organisation/wiki/Qualit%C3%A4tssicherung)
 13. [Benutzerleitfaden](https://github.com/derElias/udvide-Organisation/wiki/Benutzerleitfaden) <br />
 13.1. [mobile Android Anwendung](https://github.com/derElias/udvide-Organisation/wiki/Benutzerleitfaden#mobile-android-anwendung) <br />
