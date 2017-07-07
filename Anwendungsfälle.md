@@ -7,7 +7,7 @@
 # Marker scannen
 Kernaufgabe der Anwendung ist es zusätzliche Informationen zu mit Markern versehenen Objekten, beispielweise Bürotüren oder Exponate einer Ausstellung auf mobilen Androidgeräten anzuzeigen.
 
-Dafür ist es nötig, dass der Appnutzer den Marker, der direkt am Objekt angebracht ist, mit der Kamera seines Geräts scannt. Anschließend werden in der grafischen Benutzerschnittstelle der App die zuvor in der Webschnittstelle des Udvideservers hinterlegten Informationen angezeigt.  <br />
+Dafür ist es nötig, dass der Appnutzer den Marker, der direkt am Objekt angebracht ist, mit der Kamera seines Geräts fokussiert. Anschließend werden in der grafischen Benutzerschnittstelle der App die zuvor in der Webschnittstelle des Udvideservers hinterlegten Informationen angezeigt.  <br />
 
 ![](https://github.com/derElias/udvide-Organisation/blob/master/udvide_standard_usecase_01.png)
 
