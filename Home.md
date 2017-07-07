@@ -29,6 +29,6 @@ Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmie
 
 
 # Abbildungsverzeichnis
-1. [Projektteam mit Verantwortungsbereichen](https://github.com/derElias/udvide-Organisation/wiki/Stretchgoals)
+1. [Projektteam mit Verantwortungsbereichen](https://github.com/derElias/udvide-Organisation/blob/master/Verantwortlichkeiten.png)
 
 [<div align="right">weiter zu: Motivation und Zielsetzung</div>](https://github.com/derElias/udvide-Organisation/wiki/Motivation-und-Zielsetzung)
