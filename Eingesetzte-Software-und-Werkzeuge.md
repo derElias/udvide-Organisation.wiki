@@ -5,7 +5,7 @@
 Dabei handelt es sich um eine Entwicklungsumgebung für grafisch anspruchsvolle Anwendungen. Sie wird genutzt, um die mobile Augmented-Reality-Anwendung zu entwickeln. Die eingesetzte Programmiersprache ist C#.
 
 ## [Visual Studio](https://www.visualstudio.com/de/)
-Die Entwicklungsumgebung von Microsoft wird für das schreiben der C# Scripte für die Unity-engine benutzt
+Die Entwicklungsumgebung von Microsoft wird für das Schreiben der C# Scripte für die Unity-engine benutzt
 
 ## [Vuforia](https://www.vuforia.com/)
 Vuforia ist ein Softwareentwicklungs-Framework, dass sich in die Unity-Entwicklungsumgebung als Plug-In einfügen lässt. Sie stellt die Markererkennung bereit. 
