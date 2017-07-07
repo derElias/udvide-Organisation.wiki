@@ -34,6 +34,8 @@ Als Gebäudeverantwortlichen werden Ihnen alle betreuten Benutzerkonten und säm
 
 ![AdminMainView](https://github.com/derElias/udvide-Organisation/blob/master/AdminMainView.png)
 
+![UpdatingAdmin](https://github.com/derElias/udvide-Organisation/blob/master/UpdatingAdmin.png)
+
 Durch Klick auf den Button "Switch to Map-View" in der Navigationsleiste oben links gelangen Sie zur Kartenansicht.
 
 ### Kartenansicht
