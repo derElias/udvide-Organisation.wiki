@@ -26,19 +26,19 @@ Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem
 ### Übersicht für Gebäudeverantwortlichen
 ![AdminMainView](https://github.com/derElias/udvide-Organisation/blob/master/AdminMainView.png)
 
+### Übersicht für Objektverantwortliche
 ![EditorView](https://github.com/derElias/udvide-Organisation/blob/master/EditorView.png)
 
-![login fail](https://github.com/derElias/udvide-Organisation/blob/master/LoginFail.png)
-
+### Kartenansicht
 ![MapView](https://github.com/derElias/udvide-Organisation/blob/master/MapView.png)
 
+### Karte auswählen
 ![SelectingMap](https://github.com/derElias/udvide-Organisation/blob/master/SelectingMap.png)
 
+### Karte aktualisieren
 ![MapUpdateWindow](https://github.com/derElias/udvide-Organisation/blob/master/MapUpdateWindow.png)
 
+### Marker erstellen
 ![TargetCreation](https://github.com/derElias/udvide-Organisation/blob/master/TargetCreation.png)
-
-
-
 
 [<div align="right">weiter zu: Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)
