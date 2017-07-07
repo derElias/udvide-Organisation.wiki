@@ -21,9 +21,17 @@ Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem
 # Webschnittstelle
 
 ### am Webinterface anmelden
+Das Webinterface dient einen Gebäudeverantwortlichen dazu Benutzerkonten und Markerobjekte zu verwalten. Objektverantwortliche können lediglich ihr zugewiesenes Objekt verwalten. Sie erreichen es über ihren Webbrowser. Melden sie sich unter ihrem Benutzernamen mit ihrem Passwort an. 
+
 ![Login](https://github.com/derElias/udvide-Organisation/blob/master/Login.png)
 
+Nach erfolgreichen Einloggen, gelangen Sie abhängig von ihren Benutzerrechten entweder in die Ansicht des Gebäudeverantwortlichen oder die des Objektverantwortlichen. 
+
+Über den Button rechts in der oberen Navigationsleiste können Sie Ihre Sitzung jederzeit durch Abmelden beenden.
+
 ### Übersicht für Gebäudeverantwortlichen
+Als Gebäudeverantwortlichen werden Ihnen alle betreuten Benutzerkonten und sämtliche Marker im Gebäude angezeigt.
+
 ![AdminMainView](https://github.com/derElias/udvide-Organisation/blob/master/AdminMainView.png)
 
 ### Übersicht für Objektverantwortliche
@@ -31,6 +39,8 @@ Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem
 
 ### Kartenansicht
 ![MapView](https://github.com/derElias/udvide-Organisation/blob/master/MapView.png)
+
+![UpdatingAdmin](https://github.com/derElias/udvide-Organisation/blob/master/UpdatingAdmin.png)
 
 ### Karte auswählen
 ![SelectingMap](https://github.com/derElias/udvide-Organisation/blob/master/SelectingMap.png)
