@@ -43,9 +43,6 @@ Durch Klick auf den Button "Switch to Map-View" in der Navigationsleiste oben li
 
 ![UpdatingAdmin](https://github.com/derElias/udvide-Organisation/blob/master/UpdatingAdmin.png)
 
-### Übersicht für Objektverantwortliche
-Als Objektverantwortlicher werden Ihnen Ihr eigenes Profil und die von Ihnen verwalteten Marker angezeigt.
-![EditorView](https://github.com/derElias/udvide-Organisation/blob/master/EditorView.png)
 
 
 ### Karte auswählen
@@ -53,6 +50,11 @@ Als Objektverantwortlicher werden Ihnen Ihr eigenes Profil und die von Ihnen ver
 
 ### Karte aktualisieren
 ![MapUpdateWindow](https://github.com/derElias/udvide-Organisation/blob/master/MapUpdateWindow.png)
+
+
+### Übersicht für Objektverantwortliche
+Als Objektverantwortlicher werden Ihnen Ihr eigenes Profil und die von Ihnen verwalteten Marker angezeigt.
+![EditorView](https://github.com/derElias/udvide-Organisation/blob/master/EditorView.png)
 
 ### Marker erstellen
 ![TargetCreation](https://github.com/derElias/udvide-Organisation/blob/master/TargetCreation.png)
