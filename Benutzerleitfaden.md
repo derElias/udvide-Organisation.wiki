@@ -69,7 +69,8 @@ Mittels des Häkchen neben dem Wort "active" lässt sich festlegen, ob der Marke
 Auf der linken Seite kann eine Bilddatei als Maker ausgewählt und zum Server hochgeladen werden. <br />
 Ist dies nicht gewünscht kann mit dem Button direkt darunter ein Marker automatisch generiert werden. Dieser wird nach einem Klick auf den nächsten Button rechts daneben auf Ihr Gerät heruntergeladen.<br />
 Der Button "SELECT MAP" dient zum Auswahl der Karte des richtigen Stockwerks. <br />
-Klicken Sie nun auf das Abbild der Karte darüber, gelangen Sie in die Kartenansicht. Durch einen einfachen Klick auf eine Stelle der Gesamtkarte können Sie hier die Position des Markers festlegen. 
+Klicken Sie nun auf das Abbild der Karte darüber, gelangen Sie in die Kartenansicht. Durch einen einfachen Klick auf eine Stelle der Gesamtkarte können Sie hier die Position des Markers festlegen. <br />
+Im rechten Bereich können Sie eine textuelle Beschreibung des Objektes im Richtext Format eingeben. Dabei stehen Ihnen verschiedene Formatierungsoptionen wie etwa <bold>bold</bold> für einen fett markierten Text oder <italic></italic> für einen kursiven Text zur Verfügung. 
 
 ![TargetCreation](https://github.com/derElias/udvide-Organisation/blob/master/TargetCreation.png)
 
