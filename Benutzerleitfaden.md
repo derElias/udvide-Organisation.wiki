@@ -64,7 +64,13 @@ Als Objektverantwortlicher werden Ihnen Ihr eigenes Profil und die von Ihnen ver
 ![EditorView](https://github.com/derElias/udvide-Organisation/blob/master/EditorView.png)
 
 ### Marker erstellen
-Durch Klicken auf das Kreuz oben links kann ein neuer Marker angelegt werden. 
+Durch Klicken auf das Kreuz oben links kann ein neuer Marker angelegt werden. <br />
+Mittels des Häkchen neben dem Wort "active" lässt sich festlegen, ob der Marker vom Vuforia erkannt werden soll oder nicht. Auf diese Weise ist es möglich, den Marker weiterhin zu speichern; auch wenn er aktuell nicht mehr verwendet wird. <br />
+Auf der linken Seite kann eine Bilddatei als Maker ausgewählt und zum Server hochgeladen werden. <br />
+Ist dies nicht gewünscht kann mit dem Button direkt darunter ein Marker automatisch generiert werden. Dieser wird nach einem Klick auf den nächsten Button rechts daneben auf Ihr Gerät heruntergeladen.<br />
+Der Button "SELECT MAP" dient zum Auswahl der Karte des richtigen Stockwerks. <br />
+Klicken Sie nun auf das Abbild der Karte darüber, gelangen Sie in die Kartenansicht. Durch einen einfachen Klick auf eine Stelle der Gesamtkarte können Sie hier die Position des Markers festlegen. 
+
 ![TargetCreation](https://github.com/derElias/udvide-Organisation/blob/master/TargetCreation.png)
 
 [<div align="right">weiter zu: Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)
