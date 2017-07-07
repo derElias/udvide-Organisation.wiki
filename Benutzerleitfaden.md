@@ -64,6 +64,7 @@ Als Objektverantwortlicher werden Ihnen Ihr eigenes Profil und die von Ihnen ver
 ![EditorView](https://github.com/derElias/udvide-Organisation/blob/master/EditorView.png)
 
 ### Marker erstellen
+Durch Klicken auf das Kreuz oben links kann ein neuer Marker angelegt werden. 
 ![TargetCreation](https://github.com/derElias/udvide-Organisation/blob/master/TargetCreation.png)
 
 [<div align="right">weiter zu: Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)
