@@ -30,5 +30,12 @@ Udvide ist ein Objektinformationssystem, dass aktuell im Rahmen eines Programmie
 
 # Abbildungsverzeichnis
 1. [Projektteam mit Verantwortungsbereichen](https://github.com/derElias/udvide-Organisation/blob/master/Verantwortlichkeiten.png)
+2. [Anwendungsfall Marker scannen](udvide_standard_usecase_01.png)
+3. [Anwendungsfall Objekt anlegen](Objekt_anlegen_01.png)
+4. [Anwendungsfall Informationen aendern](Informationen_aendern_01.png)
+5. [Anwendungsarchitektur](https://github.com/derElias/udvide-Organisation/blob/master/Udvide_Architecture_01.png)
+6. [Architekturentscheidung: alternative Architektur](https://github.com/derElias/udvide-Organisation/blob/master/AlternativeArchitecture_01.png)
+7. [Benutzerinteraktionen im Lebenszyklus eines Targetobjektes](https://github.com/derElias/udvide-Organisation/wiki/Benutzerinteraktionen)
+8. [Serveraufbau: 3-Tier-Architektur](https://github.com/derElias/udvide-Organisation/blob/master/3_Tier.png)
 
 [<div align="right">weiter zu: Motivation und Zielsetzung</div>](https://github.com/derElias/udvide-Organisation/wiki/Motivation-und-Zielsetzung)
