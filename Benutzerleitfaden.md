@@ -24,7 +24,7 @@ Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem
 ![Login](https://github.com/derElias/udvide-Organisation/blob/master/Login.png)
 
 ### Übersicht für Gebäudeverantwortlichen
-[AdminMainView](https://github.com/derElias/udvide-Organisation/blob/master/AdminMainView.png)
+![AdminMainView](https://github.com/derElias/udvide-Organisation/blob/master/AdminMainView.png)
 
 ![login fail](https://github.com/derElias/udvide-Organisation/blob/master/LoginFail.png)
 
