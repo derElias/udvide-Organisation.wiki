@@ -1,7 +1,5 @@
 [zurück zu: Qualitätssicherung](https://github.com/derElias/udvide-Organisation/wiki/Qualit%C3%A4tssicherung)  
 
-to be done
-
 # mobile Android Anwendung
 Die mobile Applikation steht für Nutzer frei zur Verfügung. Sie ermöglicht das Einblenden zusätzlicher Informationen zu Objekten, wie Bürotüren, Hinweisschildern oder Exponaten in Ausstellungen. 
 Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem Androidgerät gescannt werden.
@@ -22,11 +20,9 @@ Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem
 
 # Webschnittstelle
 
-## Benutzer anlegen
+## am Webinterface anmelden
 
-## Marker erstellen
-
-## Objekt erzeugen
+![Login](https://github.com/derElias/udvide-Organisation/blob/master/Login.png)
 
 
 
