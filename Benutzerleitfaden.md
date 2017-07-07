@@ -26,6 +26,8 @@ Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem
 ### Übersicht für Gebäudeverantwortlichen
 ![AdminMainView](https://github.com/derElias/udvide-Organisation/blob/master/AdminMainView.png)
 
+![EditorView](https://github.com/derElias/udvide-Organisation/blob/master/EditorView.png)
+
 ![login fail](https://github.com/derElias/udvide-Organisation/blob/master/LoginFail.png)
 
 ![MapUpdateWindow](https://github.com/derElias/udvide-Organisation/blob/master/MapUpdateWindow.png)
@@ -34,7 +36,7 @@ Dafür muss ein am Objekt befindlicher Marker mittels der Digitalkamera in einem
 
 ![TargetCreation](https://github.com/derElias/udvide-Organisation/blob/master/TargetCreation.png)
 
-![EditorView](https://github.com/derElias/udvide-Organisation/blob/master/EditorView.png)
+
 
 
 [<div align="right">weiter zu: Lizenz](https://github.com/derElias/udvide-Organisation/wiki/Lizenz)
