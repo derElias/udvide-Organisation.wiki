@@ -27,20 +27,24 @@ Das Webinterface dient einen Gebäudeverantwortlichen dazu Benutzerkonten und Ma
 
 Nach erfolgreichen Einloggen, gelangen Sie abhängig von ihren Benutzerrechten entweder in die Ansicht des Gebäudeverantwortlichen oder die des Objektverantwortlichen. 
 
-Über den Button rechts in der oberen Navigationsleiste können Sie Ihre Sitzung jederzeit durch Abmelden beenden.
+Über den Button "Switch User Logout" rechts oben in der Navigationsleiste können Sie Ihre Sitzung jederzeit durch Abmelden beenden.
 
 ### Übersicht für Gebäudeverantwortlichen
 Als Gebäudeverantwortlichen werden Ihnen alle betreuten Benutzerkonten und sämtliche Marker im Gebäude angezeigt.
 
 ![AdminMainView](https://github.com/derElias/udvide-Organisation/blob/master/AdminMainView.png)
 
-### Übersicht für Objektverantwortliche
-![EditorView](https://github.com/derElias/udvide-Organisation/blob/master/EditorView.png)
+Durch Klick auf den Button "Switch to Map-View" in der Navigationsleiste oben links gelangen Sie zur Kartenansicht.
 
 ### Kartenansicht
 ![MapView](https://github.com/derElias/udvide-Organisation/blob/master/MapView.png)
 
 ![UpdatingAdmin](https://github.com/derElias/udvide-Organisation/blob/master/UpdatingAdmin.png)
+
+### Übersicht für Objektverantwortliche
+Als Objektverantwortlicher werden Ihnen Ihr eigenes Profil und die von Ihnen verwalteten Marker angezeigt.
+![EditorView](https://github.com/derElias/udvide-Organisation/blob/master/EditorView.png)
+
 
 ### Karte auswählen
 ![SelectingMap](https://github.com/derElias/udvide-Organisation/blob/master/SelectingMap.png)
