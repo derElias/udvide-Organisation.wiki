@@ -4,10 +4,10 @@ Das Projektteam setzt sich ausschließlich aus Mitarbeitern und Studenten der Fa
 Verantwortlich für die einzelnen Softwarekomponenten sind die Studenten:
 
 * Elias Riedel - Webinterface des udvide-Servers
-* Nicolae Ababei - mobiler Client, speziell die Schnittstellen
+* Nicolae Ababei - mobiler Client, speziell die Schnittstellen zu Unity und Webserver
 * Siegfried Sehne - mobiler Client, speziell die History
-* Simon Janssen - udvide-Server und Kommunikation zur Vuforia-Cloud
-* Lukas Ziegler - udvide-Server, Scrum-Master, Datenbank und Dokumentation
+* Simon Janssen - Serverbackend und Kommunikation zur Vuforia-Cloud
+* Lukas Ziegler - Scrum-Master, Datenbank, deren Anbindung und Dokumentation
 
 betreut werden sie dabei durch den wissenschaftlichen Mitarbeiter M.Sc. Toni Fetzer, der als Product Owner fungiert.
 
