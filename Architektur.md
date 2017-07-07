@@ -3,7 +3,7 @@
 Udvide gliedert sich in in zwei Komponenten: 
 
 [1. Der Udvide-Webserver](https://github.com/derElias/udvide-Server/wiki)<br />
-Der Udivde-Webserver basiert auf einer Drei-Tier-Architektur. Diese Vereinigt ein Webinterface als grafische Benutzerschnittstelle in der Applikationsschicht, ein Content-Management-System in der Geschäftslogik sowie ein eine Datenzugriffschicht, welche den Zugriff auf die Datenbank auf dem gleichem Server ermöglicht. <br />
+Der Udivde-Webserver basiert auf einer Drei-Tier-Architektur. Diese vereinigt ein Webinterface als grafische Benutzerschnittstelle in der Applikationsschicht, ein Content-Management-System in der Geschäftslogik sowie ein eine Datenzugriffschicht, welche den Zugriff auf die Datenbank auf dem gleichem Server ermöglicht. <br />
 Udvide setzt einen aktuellen Debianserver ein, der Inhalte für den Client bereitstellt. Darauf kommt eine My-SQL-Datenbank zum Einsatz, die Informationen zu allen Objekten enthält, die dem System bekannt sind. Ein Apache2-Server stellt sowohl die Basis für ein Content-Management-System für die Verwaltung von Objekten als auch ein Webinterface zur Verfügung, in das ein Gebäudeverantwortlicher neue Objekte eintragen und Informationen zu bestehenden Objekten hinzufügen kann.
 
 1.1. Anbindung zum Vuforia-Server
