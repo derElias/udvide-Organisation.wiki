@@ -9,18 +9,18 @@ verwaltet die Informationen zu einem konkretem, ihm zugeordneten Objekt und das 
 erhält Informationen zu sämtlichen gescannten Objekten über die mobile Anwendung.
 
 # User Stories
-### Als Endnutzer kann ich ...<br />
+### Als Endnutzer kann ich ...
 ... Informationen zu allen markierten Objekten in einem Gebäude angezeigt bekommen. <br />
 ... Objektinformationen zu gescannten Objekten in einem Verlauf einsehen. <br />
 ... ein integriertes Blitzlicht als Beleutung verwenden. 
 
-### Als Gebäudeverantwortlicher kann ich ... <br />
+### Als Gebäudeverantwortlicher kann ich ...
 ... Objekteigner anlegen. <br />
 ... Objekte anlegen. <br />
 ... Informationen anlegen und ändern. <br />
 ... Karten anlegen. <br />
 
-### Als Objekteigner kann ich: <br />
+### Als Objekteigner kann ich ...
 ... Targets erstellen. <br />
 ... Targetpostition ändern. <br />
 ... Objektinformationen ändern. 
