@@ -34,23 +34,30 @@ Als Gebäudeverantwortlichen werden Ihnen alle betreuten Benutzerkonten und säm
 
 ![AdminMainView](https://github.com/derElias/udvide-Organisation/blob/master/AdminMainView.png)
 
+### Benutzerkonto aktualisieren
+Mit einem Klick auf das Kreuz links oben neben den "Users" können Sie einen neuen Benutzer anlegen. Die gleiche Ansicht erhalten Sie, wenn sie bei einem der aufgelisteten bestehenden Benutzerkonten auf das Symbol mit dem Stift und dem Papier klicken. <br />
+Zu jedem Benutzerkonto werden diejenigen Marker farblich makiert, die von diesem geändert werden können. 
+Der Mülleimer rechts daneben dient zum Löschen eines Benutzers. <br />
+Ist das Bearbeitungsfenster geöffnet, wandelt er sich zu einem Kreuz mit dem Sie das aktuelle Fenster wieder schließen können.<br />
+Für jeden Benutzer ist neben dem Benutzernamen ein Passwort und eine Benutzerrolle einzugeben. Während Sie die ersten beiden frei vergeben können, müssen Sie Letztere aus den Optionen Admin für Gebäudeverantwortliche und Editor für Objektverantwortliche nach dem gewünschten Berechtigungslevel wählen.
 ![UpdatingAdmin](https://github.com/derElias/udvide-Organisation/blob/master/UpdatingAdmin.png)
 
-Durch Klick auf den Button "Switch to Map-View" in der Navigationsleiste oben links gelangen Sie zur Kartenansicht.
 
 ### Kartenansicht
+Durch Klick auf den Button "Switch to Map-View" in der Navigationsleiste oben links gelangen Sie zur Kartenansicht.
 ![MapView](https://github.com/derElias/udvide-Organisation/blob/master/MapView.png)
 
-![UpdatingAdmin](https://github.com/derElias/udvide-Organisation/blob/master/UpdatingAdmin.png)
+
 
 
 
 ### Karte auswählen
+Durch Klicken des Kreuzes oben links können Sie die passende Karte zum jeweiligen Stockwerk auswählen.
 ![SelectingMap](https://github.com/derElias/udvide-Organisation/blob/master/SelectingMap.png)
 
 ### Karte aktualisieren
+Anschließend haben Sie die Möglichkeit mittels des Buttons "Datei auswählen" eine neue Karte für dieses Stockwert zum Server hochzuladen. Die Änderung muss daraufhin mit dem Diskettensymbol oben rechts gespeichert werden. 
 ![MapUpdateWindow](https://github.com/derElias/udvide-Organisation/blob/master/MapUpdateWindow.png)
-
 
 ### Übersicht für Objektverantwortliche
 Als Objektverantwortlicher werden Ihnen Ihr eigenes Profil und die von Ihnen verwalteten Marker angezeigt.
